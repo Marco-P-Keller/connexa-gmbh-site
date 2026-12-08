@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="de" class="js">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="theme-color" content="#05060A"/>
+  <title>Gründer — Connexa GmbH</title>
+  <meta name="description" content="Die drei Gründer von Connexa GmbH: Marco P. Keller, Janis Papageorgiou, Marius Joerger — Swiss Made Leadership."/>
+  <link rel="icon" href="LogoV1.jpg" type="image/jpeg"/>
+  <link rel="stylesheet" href="styles.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet"/>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/lenis@1.0.42/dist/lenis.min.js"></script>
+  <style>
+    .founder-chapter {
+      display: grid;
+      grid-template-columns: minmax(280px, 0.9fr) 1.1fr;
+      gap: clamp(2rem, 5vw, 5rem);
+      align-items: center;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding-inline: var(--container-pad);
+      padding-block: var(--sp-9);
+    }
+    .founder-chapter + .founder-chapter { border-top: 1px solid rgba(10, 13, 26, 0.08); }
+    .section--dark .founder-chapter + .founder-chapter { border-top-color: rgba(255, 255, 255, 0.08); }
+    .founder-chapter--flip { grid-template-columns: 1.1fr minmax(280px, 0.9fr); }
+    .founder-chapter--flip .founder-chapter__portrait { order: 2; }
+    @media (max-width: 860px) {
+      .founder-chapter, .founder-chapter--flip {
+        grid-template-columns: 1fr;
+        gap: var(--sp-5);
+      }
+      .founder-chapter--flip .founder-chapter__portrait { order: 0; }
+    }
+    .founder-chapter__portrait {
+      aspect-ratio: 4 / 5;
+      border-radius: var(--r-lg);
+      overflow: hidden;
+      background: linear-gradient(180deg, rgba(255,255,255,0.06), rgba(255,255,255,0.01));
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      box-shadow: 0 40px 120px -60px rgba(0,0,0,0.6);
+    }
+    .founder-chapter__portrait img { width: 100%; height: 100%; object-fit: cover; filter: grayscale(0.12) contrast(1.05); }
+    .founder-chapter__meta {
+      font-family: var(--font-mono);
+      font-size: var(--fs-xs);
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--synaptic);
+      margin-bottom: var(--sp-3);
+    }
+    .founder-chapter__name {
+      font-size: clamp(2rem, 4.5vw, 3.75rem);
+      font-weight: 900;
+      letter-spacing: -0.03em;
+      line-height: 1;
+      color: #fff;
+      margin-bottom: var(--sp-2);
+    }
+    .founder-chapter__role {
+      font-family: var(--font-display);
+      font-style: italic;
+      font-size: var(--fs-xl);
+      color: var(--cortex);
+      margin-bottom: var(--sp-5);
+    }
+    .founder-chapter__bio { color: rgba(255, 255, 255, 0.72); font-size: var(--fs-base); line-height: 1.75; max-width: 56ch; }
+  </style>
+</head>
+<body>
+
+<a href="#main" class="skip-link">Skip to content</a>
+
+<main id="main">
+
+<section class="page-hero">
+  <div class="page-hero__inner u-reveal">
+    <span class="eyebrow">Das Team</span>
+    <h1>Drei Menschen. <span class="serif">Eine Mission.</span></h1>
+    <p>Die Gründer von Connexa GmbH — Swiss Made Leadership für datenschutzorientierte KI-Apps.</p>
+  </div>
+</section>
+
+<section class="section section--dark" style="padding-block:0;">
+  <article class="founder-chapter u-reveal">
+    <div class="founder-chapter__portrait">
+      <img src="assets/images/founders/marco.webp" alt="Marco P. Keller" loading="lazy"/>
+    </div>
+    <div>
+      <div class="founder-chapter__meta">CEO · Co-Founder</div>
+      <h2 class="founder-chapter__name">Marco P.<br>Keller</h2>
+      <div class="founder-chapter__role">„Vision trifft Umsetzung."</div>
+      <p class="founder-chapter__bio">Automatisierungsingenieur und Tech-Unternehmer. Ehemaliger Aufklärungsoffizier mit Hintergrund in Mechatronik und Softwareentwicklung. Verantwortet bei Connexa Produktvision, KI-Strategie und Unternehmensführung. Treibt jede Entscheidung mit einem klaren Kompass: Technologie muss dem Menschen dienen — nicht umgekehrt.</p>
+    </div>
+  </article>
+
+  <article class="founder-chapter founder-chapter--flip u-reveal">
+    <div class="founder-chapter__portrait">
+      <img src="assets/images/founders/janis.webp" alt="Janis Papageorgiou" loading="lazy"/>
+    </div>
+    <div>
+      <div class="founder-chapter__meta">CTO · Co-Founder</div>
+      <h2 class="founder-chapter__name">Janis<br>Papageorgiou</h2>
+      <div class="founder-chapter__role">„Code, der Vertrauen verdient."</div>
+      <p class="founder-chapter__bio">Lead-Entwickler mit 5+ Jahren in Mobile, Backend und ML-Systemen. Entwickelt Connexas KI-Infrastruktur — skalierbar, sauber und datenschutzkonform von Grund auf. Spezialisiert auf Flutter, Cloud-Native-Architekturen und performante On-Device-AI. Glaubt, dass Sicherheit und Eleganz sich nicht ausschließen — sondern bedingen.</p>
+    </div>
+  </article>
+
+  <article class="founder-chapter u-reveal">
+    <div class="founder-chapter__portrait">
+      <img src="assets/images/founders/marius.webp" alt="Marius Joerger" loading="lazy"/>
+    </div>
+    <div>
+      <div class="founder-chapter__meta">CFO · Co-Founder</div>
+      <h2 class="founder-chapter__name">Marius<br>Joerger</h2>
+      <div class="founder-chapter__role">„Zahlen, die Geschichten erzählen."</div>
+      <p class="founder-chapter__bio">Software-Ingenieur mit Finanzexpertise. Verbindet technische Präzision mit Finanzstrategie — verantwortet Kapitalallokation, Wachstumsplanung und Connexas Weg zur Profitabilität. Sorgt dafür, dass Connexa schnell wächst, ohne seine Werte zu verlieren. Jeder Franken fließt dorthin, wo er Nutzer und Team nachhaltig stärkt.</p>
+    </div>
+  </article>
+</section>
+
+<section class="section section--light">
+  <div class="container">
+    <div class="prose u-reveal">
+      <span class="eyebrow">Warum wir es tun</span>
+      <h2>Die Gründungsgeschichte.</h2>
+      <p>Wir erkannten, dass Technologie Menschen digital vernetzter machte — aber im echten Leben isolierter. Soziale Plattformen wurden für Abhängigkeit entwickelt, nicht für echte Verbindungen. KI wurde zur Waffe der Aufmerksamkeitsökonomie, statt zum Werkzeug des Menschen.</p>
+      <p>Deshalb gründeten wir Connexa GmbH in der Schweiz mit einer klaren Mission: KI-gestützte Produkte bauen, die echte Beziehungen stärken. Transparent. Datenschutz zuerst. Entwickelt, um den Nutzer zu respektieren — niemals zu manipulieren.</p>
+      <p>Heute entwickeln wir Mobile Apps und KI-Integrationslösungen, bei denen künstliche Intelligenz leise im Hintergrund arbeitet — schützend, verifizierend und menschliche Erfahrungen bereichernd.</p>
+      <blockquote>„Built in Switzerland by three people who believe technology should serve humans — not the other way around."</blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="final-cta">
+  <div class="final-cta__inner u-reveal">
+    <h2>Sprich mit <span class="serif">uns.</span></h2>
+    <p>Ob Kooperation, Investment oder einfach Austausch — wir hören zu.</p>
+    <div class="cluster">
+      <a href="contact.html" class="btn btn--primary" data-magnetic>Kontakt aufnehmen</a>
+      <a href="about.html" class="btn btn--secondary" data-magnetic>Mehr über Connexa</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<script src="shared.js"></script>
+</body>
+</html>

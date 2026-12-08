@@ -1,0 +1,8 @@
+User-Agent: *
+Allow: /
+
+User-Agent: *
+Disallow: /api/
+
+Host: https://connexa-gmbh.ch
+Sitemap: https://connexa-gmbh.ch/sitemap.xml

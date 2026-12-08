@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="de" class="js">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="theme-color" content="#05060A"/>
+  <title>Manifest — Connexa GmbH</title>
+  <meta name="description" content="Das Connexa-Manifest: Warum wir KI bauen, die dem Menschen dient — nicht der Aufmerksamkeitsökonomie."/>
+  <link rel="icon" href="LogoV1.jpg" type="image/jpeg"/>
+  <link rel="stylesheet" href="styles.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet"/>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/lenis@1.0.42/dist/lenis.min.js"></script>
+  <style>
+    .manifesto-numeral {
+      font-family: var(--font-mono);
+      font-size: var(--fs-xs);
+      color: var(--synaptic);
+      letter-spacing: 0.2em;
+      display: block;
+      margin-bottom: var(--sp-3);
+    }
+    .manifesto-statement {
+      font-family: var(--font-display);
+      font-style: italic;
+      font-weight: 400;
+      font-size: clamp(1.75rem, 3.5vw, 2.75rem);
+      line-height: 1.25;
+      letter-spacing: -0.01em;
+      max-width: 22ch;
+    }
+    .section--light .manifesto-statement { color: var(--ink); }
+    .section--dark .manifesto-statement { color: #fff; }
+    .manifesto-body {
+      max-width: 56ch;
+      font-size: var(--fs-base);
+      line-height: 1.8;
+      margin-top: var(--sp-5);
+    }
+    .section--dark .manifesto-body { color: rgba(255,255,255,0.72); }
+    .manifesto-chapter {
+      max-width: 960px;
+      margin: 0 auto;
+      padding-inline: var(--container-pad);
+      padding-block: var(--sp-9);
+    }
+  </style>
+</head>
+<body>
+
+<a href="#main" class="skip-link">Skip to content</a>
+
+<main id="main">
+
+<section class="page-hero">
+  <div class="page-hero__inner u-reveal">
+    <span class="eyebrow">Manifest</span>
+    <h1>Was wir <span class="serif">glauben.</span></h1>
+    <p>Sechs Überzeugungen, auf denen Connexa aufbaut. Kein Marketing. Keine Floskeln. Die Regeln, die wir nicht brechen.</p>
+  </div>
+</section>
+
+<section class="section section--light" style="padding-block:0;">
+  <div class="manifesto-chapter u-reveal">
+    <span class="manifesto-numeral">01 — Primat</span>
+    <p class="manifesto-statement">Technologie dient dem Menschen. Nicht umgekehrt.</p>
+    <p class="manifesto-body">Jede Designentscheidung bei Connexa beginnt mit einer Frage: Macht das den Nutzer souveräner — oder nur abhängiger? Wenn die Antwort nicht klar positiv ist, bauen wir es nicht. Wir optimieren nicht auf Watch-Time, Engagement oder Retention auf Kosten der Nutzer. Wir optimieren auf echten Nutzen.</p>
+  </div>
+</section>
+
+<section class="section section--dark" style="padding-block:0;">
+  <div class="manifesto-chapter u-reveal">
+    <span class="manifesto-numeral">02 — Privatsphäre</span>
+    <p class="manifesto-statement">Privatsphäre ist keine Einstellung. Sie ist eine Architektur.</p>
+    <p class="manifesto-body">Datenschutz ist nicht ein Häkchen in den Einstellungen, das Nutzer finden müssen. Er ist die Grundstruktur unserer Systeme: On-Device-Verarbeitung, Ende-zu-Ende-Verschlüsselung, Schweizer Hosting, Zero-Knowledge, wo immer möglich. Was wir nicht haben, können wir nicht verlieren — und niemand kann es uns abnehmen.</p>
+  </div>
+</section>
+
+<section class="section section--light" style="padding-block:0;">
+  <div class="manifesto-chapter u-reveal">
+    <span class="manifesto-numeral">03 — Ehrlichkeit</span>
+    <p class="manifesto-statement">Keine Dark Patterns. Nie.</p>
+    <p class="manifesto-body">Keine Tricks, um Einwilligungen zu erschleichen. Keine versteckten Opt-outs. Keine Gamification, die Verhalten manipuliert. Wir respektieren unsere Nutzer wie wir selbst als Nutzer respektiert werden möchten — mit klaren Formulierungen, direkten Schaltern und der Annahme, dass das Gegenüber mündig ist.</p>
+  </div>
+</section>
+
+<section class="section section--dark" style="padding-block:0;">
+  <div class="manifesto-chapter u-reveal">
+    <span class="manifesto-numeral">04 — Fokus</span>
+    <p class="manifesto-statement">Weniger ist mehr. Immer.</p>
+    <p class="manifesto-body">Just100 begrenzt auf 100 Kontakte. AllMind AI hat keinen Feed. Krypta zeigt keine Leseempfehlungen. Wir setzen Grenzen, weil Grenzen Aufmerksamkeit schützen — und Aufmerksamkeit heute das knappste Gut ist. Eine App sollte ein Werkzeug sein, kein Casino.</p>
+  </div>
+</section>
+
+<section class="section section--light" style="padding-block:0;">
+  <div class="manifesto-chapter u-reveal">
+    <span class="manifesto-numeral">05 — Swiss Made</span>
+    <p class="manifesto-statement">Wir bauen in der Schweiz. Das ist keine Dekoration.</p>
+    <p class="manifesto-body">Schweizer Datenschutzrecht ist das strengste in Europa. Schweizer Hosting bedeutet konkrete Rechtssicherheit, nicht bloss ein Flaggen-Emoji. Wir entwickeln hier, wir hosten hier, wir leben hier — und wir machen es zur Bedingung, dass es so bleibt.</p>
+  </div>
+</section>
+
+<section class="section section--dark" style="padding-block:0;">
+  <div class="manifesto-chapter u-reveal">
+    <span class="manifesto-numeral">06 — Beziehung</span>
+    <p class="manifesto-statement">KI, die Nähe schafft. Nicht Distanz.</p>
+    <p class="manifesto-body">Der Sinn künstlicher Intelligenz ist nicht, Menschen durch Maschinen zu ersetzen. Der Sinn ist, Menschen Zeit und Aufmerksamkeit zurückzugeben — für das, was nur sie können: echte Gespräche, echte Beziehungen, echte Gedanken. Wenn unsere KI dich abhängig macht, haben wir sie falsch gebaut.</p>
+  </div>
+</section>
+
+<section class="final-cta">
+  <div class="final-cta__inner u-reveal">
+    <h2>Wenn dich das trifft. <span class="serif">Werde Teil davon.</span></h2>
+    <p>Als Nutzer. Als Partner. Als jemand, der weiss, dass Technologie besser sein muss.</p>
+    <div class="cluster">
+      <a href="apps.html" class="btn btn--primary" data-magnetic>Unsere Apps</a>
+      <a href="contact.html" class="btn btn--secondary" data-magnetic>Mit uns reden</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<script src="shared.js"></script>
+</body>
+</html>

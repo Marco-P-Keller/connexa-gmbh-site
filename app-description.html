@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="theme-color" content="#030b1a"/>
+  <title>App Description — Connexa GmbH</title>
+  <link rel="icon" href="LogoV1.jpg" type="image/jpeg"/>
+  <link rel="stylesheet" href="styles.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+</head>
+<body>
+<canvas id="networkCanvas"></canvas>
+<nav class="navbar">
+  <div class="navbar-brand"><a href="index.html">Connexa</a></div>
+  <div class="nav-right">
+    <div class="language-switcher">
+      <select id="languageSelect" onchange="changeLanguage(this.value)">
+        <option value="en">EN</option><option value="de">DE</option>
+      </select>
+    </div>
+    <button class="navbar-toggle" id="mobileMenu" aria-label="Menu" aria-expanded="false">
+      <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" data-translate="nav.home">Home</a></li>
+      <li><a href="founders.html" data-translate="nav.founders">Founders</a></li>
+      <li><a href="contact.html" data-translate="nav.contact">Contact</a></li>
+      <li><a href="get-started.html" data-translate="nav.download">Download</a></li>
+      <li><a href="ai/" class="nav-ai-btn" data-translate="nav.ai">Try AI App</a></li>
+    </ul>
+  </div>
+</nav>
+<div class="page-container">
+      <div class="page-content">
+        <div class="page-header">
+          <h1>App Description</h1>
+          <p>Die folgenden App Descriptions müssen in den App Stores verwendet werden</p>
+        </div>
+
+        <!-- English Version -->
+        <div class="content-box">
+          <h2>🇺🇸 English Version</h2>
+          <div class="description-text">Collective AI - Your Personal AI Council
+Get comprehensive answers by consulting multiple AI models simultaneously.
+
+Features:
+• Select exactly 3 AI models to form your council
+• Get synthesized answers from multiple AI perspectives
+• Expert mode with additional AI models
+• Premium subscription for unlimited access
+
+Terms of Use: <a href="https://connexa-gmbh.ch/terms" class="terms-link">https://connexa-gmbh.ch/terms</a></div>
+        </div>
+
+        <!-- German Version -->
+        <div class="content-box">
+          <h2>🇩🇪 German Version</h2>
+          <div class="description-text">Collective AI - Dein persönliches KI-Rat
+Erhalte umfassende Antworten, indem du mehrere KI-Modelle gleichzeitig konsultierst.
+
+Features:
+• Wähle genau 3 KI-Modelle für deinen Rat
+• Erhalte synthetisierte Antworten von mehreren KI-Perspektiven
+• Experten-Modus mit zusätzlichen KI-Modellen
+• Premium-Abonnement für unbegrenzten Zugang
+
+Terms of Use: <a href="https://connexa-gmbh.ch/terms" class="terms-link">https://connexa-gmbh.ch/terms</a></div>
+        </div>
+
+        <div class="warning-box">
+          <strong>Wichtig:</strong> Der Link "Terms of Use: https://connexa-gmbh.ch/terms" muss am Ende der App Description stehen, für alle Sprachen. Der Link muss funktionieren (im Browser testen).
+        </div>
+      </div>
+    </div>
+<footer>
+  <div class="footer-inner">
+    <ul class="footer-links">
+      <li><a href="index.html" data-translate="footer.home">Home</a></li>
+      <li><a href="founders.html" data-translate="footer.founders">Founders</a></li>
+      <li><a href="contact.html" data-translate="footer.contact">Contact</a></li>
+      <li><a href="get-started.html" data-translate="footer.download">Download</a></li>
+      <li><a href="ai/" data-translate="footer.ai">Try AI App</a></li>
+      <li><a href="privacy-policy.html" data-translate="footer.privacy">Privacy Policy</a></li>
+      <li><a href="terms-of-service.html" data-translate="footer.terms">Terms</a></li>
+      <li><a href="imprint.html" data-translate="footer.imprint">Imprint</a></li>
+    </ul>
+    <p class="footer-copy" data-translate="footer.copy">© 2025 Connexa GmbH · Sirnach, Switzerland</p>
+  </div>
+</footer>
+<script>
+  const translations = {
+    en: { "nav.home":"Home","nav.founders":"Founders","nav.contact":"Contact","nav.download":"Download","nav.ai":"Try AI App","footer.home":"Home","footer.founders":"Founders","footer.contact":"Contact","footer.download":"Download","footer.ai":"Try AI App","footer.privacy":"Privacy Policy","footer.terms":"Terms","footer.imprint":"Imprint","footer.copy":"© 2025 Connexa GmbH · Sirnach, Switzerland" },
+    de: { "nav.home":"Start","nav.founders":"Gründer","nav.contact":"Kontakt","nav.download":"Download","nav.ai":"KI-App testen","footer.home":"Start","footer.founders":"Gründer","footer.contact":"Kontakt","footer.download":"Download","footer.ai":"KI-App testen","footer.privacy":"Datenschutz","footer.terms":"Nutzungsbedingungen","footer.imprint":"Impressum","footer.copy":"© 2025 Connexa GmbH · Sirnach, Schweiz" }
+  };
+  function changeLanguage(l){
+    localStorage.setItem('lang',l);
+    const s=document.getElementById('languageSelect'); if(s) s.value=l;
+    document.querySelectorAll('[data-translate]').forEach(el=>{
+      const k=el.getAttribute('data-translate');
+      if(translations[l]?.[k]) el.textContent=translations[l][k];
+    });
+  }
+  document.addEventListener('DOMContentLoaded',()=>changeLanguage(localStorage.getItem('lang')||'en'));
+  </script>
+  <script src="shared.js"></script>
+</body>
+</html>
