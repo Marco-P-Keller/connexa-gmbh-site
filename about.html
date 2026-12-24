@@ -1,128 +1,30 @@
-<!DOCTYPE html>
-<html lang="de" class="js">
-<head>
-  <meta charset="UTF-8"/>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <meta name="theme-color" content="#05060A"/>
-  <title>Über uns — Connexa GmbH</title>
-  <meta name="description" content="Connexa GmbH — Schweizer Softwareunternehmen für KI-gestützte Mobile Apps. Datenschutz, Authentizität und echte Verbindungen."/>
-  <link rel="icon" href="LogoV1.jpg" type="image/jpeg"/>
-  <link rel="stylesheet" href="styles.css"/>
-  <link rel="preconnect" href="https://fonts.googleapis.com"/>
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet"/>
-  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
-  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
-  <script defer src="https://cdn.jsdelivr.net/npm/lenis@1.0.42/dist/lenis.min.js"></script>
-</head>
-<body>
+<!DOCTYPE html><html lang="de-CH" style="background:#000"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><script>
+      /* Bewegung nur, wenn sie erwünscht ist und der Browser sie beherrscht. Meldet sich motion.ts nicht, bleibt die ruhige Fassung. */
+      (function (d) {
+        if (!matchMedia('(prefers-reduced-motion: no-preference)').matches || !window.CSS || !CSS.supports('height', '100lvh') || !CSS.supports('overflow', 'clip')) return;
+        d.classList.add('motion');
+        addEventListener('load', function () { setTimeout(function () { d.dataset.motion || d.classList.remove('motion'); }, 2500); });
 
-<a href="#main" class="skip-link">Skip to content</a>
-
-<main id="main">
-
-<section class="page-hero">
-  <div class="page-hero__inner u-reveal">
-    <span class="eyebrow">Wer wir sind</span>
-    <h1>Technologie, <span class="serif">die verbindet.</span></h1>
-    <p>Connexa GmbH ist ein Schweizer Softwareunternehmen, das KI-gestützte Mobile Apps entwickelt — mit Fokus auf Datenschutz, Authentizität und echten menschlichen Verbindungen.</p>
-  </div>
-</section>
-
-<section class="section section--light">
-  <div class="container">
-    <div class="prose u-reveal">
-      <span class="eyebrow">Unsere Geschichte</span>
-      <h2>Warum es Connexa gibt.</h2>
-      <p>Connexa wurde gegründet, weil wir glauben, dass die Technologiebranche einen Kurs korrigieren muss. Social Media hat aus menschlicher Verbindung ein Geschäftsmodell gemacht — und dabei die Verbindung selbst zerstört. KI wird häufig eingesetzt, um Nutzer zu manipulieren, nicht um ihnen zu helfen.</p>
-      <p>Wir entwickeln Apps, die anders ticken. Keine Follower-Zahlen. Keine Werbealgorithmen. Keine dunklen Muster. Nur Technologie, die echte Verbindungen stärkt, tieferes Denken ermöglicht und deine Daten wirklich schützt.</p>
-      <p>Als Schweizer Unternehmen sind wir dem strengsten Datenschutzrecht Europas verpflichtet — dem Schweizer DSG und der europäischen DSGVO. Nicht weil wir müssen, sondern weil wir es für richtig halten.</p>
-      <blockquote>Technologie sollte den Menschen dienen — nicht umgekehrt.</blockquote>
-    </div>
-  </div>
-</section>
-
-<section class="section section--dark">
-  <div class="container u-reveal" style="text-align:center;max-width:720px;margin-inline:auto;margin-bottom:var(--sp-9);">
-    <span class="eyebrow" style="justify-content:center;">Unsere Werte</span>
-    <h2 style="color:#fff;margin-block:var(--sp-4);font-size:clamp(2rem,4vw,3.5rem);letter-spacing:-0.02em;">Was uns <span class="serif" style="font-family:var(--font-display);font-style:italic;font-weight:400;color:var(--cortex);">antreibt.</span></h2>
-    <p style="color:rgba(255,255,255,0.7);">Vier Prinzipien, an denen wir jede Entscheidung messen.</p>
-  </div>
-  <div class="feature-grid">
-    <div class="feature-card u-reveal">
-      <div class="feature-card__icon">🔒</div>
-      <h3>Privacy by Design</h3>
-      <p>Datenschutz ist kein Feature — es ist die Grundlage jeder Designentscheidung, die wir treffen.</p>
-    </div>
-    <div class="feature-card u-reveal">
-      <div class="feature-card__icon">🧭</div>
-      <h3>Authentizität</h3>
-      <p>Wir bauen Produkte, hinter denen wir stehen. Keine Dark Patterns, keine manipulativen Mechanismen.</p>
-    </div>
-    <div class="feature-card u-reveal">
-      <div class="feature-card__icon">🇨🇭</div>
-      <h3>Swiss Made</h3>
-      <p>Entwicklung, Hosting und Datenspeicherung in der Schweiz — unter Schweizer Recht und Qualitätsstandards.</p>
-    </div>
-    <div class="feature-card u-reveal">
-      <div class="feature-card__icon">💡</div>
-      <h3>Innovation mit Sinn</h3>
-      <p>Wir setzen KI dort ein, wo sie wirklich hilft — nicht als Buzzword, sondern als sinnvolles Werkzeug.</p>
-    </div>
-  </div>
-</section>
-
-<section class="founder-moment" aria-labelledby="teamHeading">
-  <div class="founder-moment__inner">
-    <div class="u-reveal" style="text-align:center;">
-      <span class="eyebrow" style="justify-content:center;color:rgba(255,255,255,0.6);">Das Team</span>
-      <h2 id="teamHeading" style="color:#fff;font-size:clamp(2rem,4vw,3.5rem);letter-spacing:-0.02em;margin-block:var(--sp-4);">Drei Gründer. <span class="serif" style="font-family:var(--font-display);font-style:italic;font-weight:400;">Eine Mission.</span></h2>
-    </div>
-    <div class="founder-portraits u-reveal">
-      <figure class="founder-portrait">
-        <img src="assets/images/founders/marco.webp" alt="Marco P. Keller" width="800" height="1000" loading="lazy"/>
-        <figcaption class="founder-portrait__name">Marco · CEO</figcaption>
-      </figure>
-      <figure class="founder-portrait">
-        <img src="assets/images/founders/marius.webp" alt="Marius" width="800" height="1000" loading="lazy"/>
-        <figcaption class="founder-portrait__name">Marius · CTO</figcaption>
-      </figure>
-      <figure class="founder-portrait">
-        <img src="assets/images/founders/janis.webp" alt="Janis" width="800" height="1000" loading="lazy"/>
-        <figcaption class="founder-portrait__name">Janis · COO</figcaption>
-      </figure>
-    </div>
-    <div class="founder-moment__cta u-reveal">
-      <a href="founders.html" class="btn btn--ghost" data-magnetic style="color:#fff;">Founder-Bios lesen →</a>
-    </div>
-  </div>
-</section>
-
-<section class="section section--light">
-  <div class="container">
-    <div class="prose u-reveal">
-      <span class="eyebrow">Standort &amp; Kontakt</span>
-      <h2>Mitten in der Schweiz.</h2>
-      <p><strong>Connexa GmbH</strong><br>Wilerstrasse 82<br>8370 Sirnach<br>Schweiz</p>
-      <p>UID: CHE-196.465.062 · HR-Nr.: CH-440.4.042.044-3<br>Handelsregisteramt TG · Eingetragen: 28.10.2024<br>E-Mail: <a href="mailto:info@connexa-gmbh.ch">info@connexa-gmbh.ch</a></p>
-      <p><a href="imprint.html">Vollständiges Impressum →</a></p>
-    </div>
-  </div>
-</section>
-
-<section class="final-cta" aria-labelledby="ctaHeading">
-  <div class="final-cta__inner u-reveal">
-    <h2 id="ctaHeading">Lern uns <span class="serif">kennen.</span></h2>
-    <p>Ob Presse-Anfrage, Projektidee oder Feedback — wir freuen uns auf dein Signal.</p>
-    <div class="cluster">
-      <a href="contact.html" class="btn btn--primary" data-magnetic>Kontakt aufnehmen</a>
-      <a href="apps.html" class="btn btn--secondary" data-magnetic>Unsere Apps</a>
-    </div>
-  </div>
-</section>
-
-</main>
-
-<script src="shared.js"></script>
-</body>
-</html>
+        /* Seitenwechsel zu einer App: Ihr Symbol fliegt mit und wird auf der neuen Seite zur Lampe (Regeln in global.css). */
+        var lamp;
+        var name = function (icon, change) {
+          icon.style.viewTransitionName = 'lamp';
+          var done = function () { icon.style.viewTransitionName = ''; };
+          change.finished.then(done, done);
+        };
+        addEventListener('click', function (e) {
+          var a = e.target.closest('a[href^="/apps/"]');
+          lamp = a && (a.querySelector('.icon') || (a.closest('[data-vt]') || a).querySelector('.icon'));
+        }, true);
+        addEventListener('pageswap', function (e) { if (e.viewTransition && lamp) name(lamp, e.viewTransition); });
+        addEventListener('pagereveal', function (e) {
+          var icon = e.viewTransition && document.querySelector('.show .scene .icon');
+          var r = icon && icon.getBoundingClientRect();
+          if (!r || r.bottom < 0) return;
+          d.dataset.via = 'lamp';
+          d.style.setProperty('--vx', r.left + r.width / 2 + 'px');
+          d.style.setProperty('--vy', r.top + r.height / 2 + 'px');
+          name(icon, e.viewTransition);
+        });
+      })(document.documentElement);
+    </script><title>Über uns | Connexa GmbH</title><meta name="description" content="Connexa ist eine Softwarefirma aus Sirnach im Thurgau, gegründet 2024 und geführt von Marco Keller und Marius Jörger. Fünfzehn eigene Apps seit August 2025."><link rel="canonical" href="https://connexa-gmbh.ch/ueber-uns/"><link rel="preload" href="/_a/jost-latin.BzT6BTit.woff2" as="font" type="font/woff2" crossorigin><link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" href="/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#000"><meta property="og:type" content="website"><meta property="og:site_name" content="Connexa GmbH"><meta property="og:locale" content="de_CH"><meta property="og:title" content="Über uns | Connexa GmbH"><meta property="og:description" content="Connexa ist eine Softwarefirma aus Sirnach im Thurgau, gegründet 2024 und geführt von Marco Keller und Marius Jörger. Fünfzehn eigene Apps seit August 2025."><meta property="og:url" content="https://connexa-gmbh.ch/ueber-uns/"><meta property="og:image" content="https://connexa-gmbh.ch/og/ueber-uns.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"AboutPage","url":"https://connexa-gmbh.ch/ueber-uns/","mainEntity":{"@type":"Organization","@id":"https://connexa-gmbh.ch/#organization","name":"Connexa GmbH","url":"https://connexa-gmbh.ch/","foundingDate":"2024-10-28","address":{"@type":"PostalAddress","streetAddress":"Wilerstrasse 82","postalCode":"8370","addressLocality":"Sirnach","addressRegion":"TG","addressCountry":"CH"},"employee":[{"@type":"Person","name":"Marco Keller","jobTitle":"Vorsitz der Geschäftsführung"},{"@type":"Person","name":"Marius Jörger","jobTitle":"Geschäftsführung"}]}}]}</script><link rel="stylesheet" href="/_a/Base.BExHLQ3l.css"><link rel="stylesheet" href="/_a/Contact.DQCId54G.css"><link rel="stylesheet" href="/_a/index.P37Zwncs.css"></head><body><a class="skip" href="#inhalt">Zum Inhalt</a><div class="field" style="--field:#000;--on:#fff"><header class="header wrap"><a class="brand" href="/" aria-label="Connexa, zur Startseite"><svg viewBox="0 0 624 792" fill="currentColor" aria-hidden="true"><circle cx="227" cy="60" r="27"></circle><circle cx="312" cy="43" r="27"></circle><circle cx="397.5" cy="60" r="27"></circle><path d="M252.5 130 16 639 67 707zM312 130 272 776H352zM371.5 130 608 639 557 707z"></path></svg>Connexa</a><button class="menu-btn" type="button" popovertarget="nav">Menü</button><nav class="nav" id="nav" popover aria-label="Hauptnavigation"><button class="menu-btn close" type="button" popovertarget="nav" popovertargetaction="hide">Schliessen</button><ul><li><a href="/apps/">Apps</a></li><li><a href="/leistungen/">Leistungen</a></li><li><a href="/ueber-uns/" aria-current="page">Über uns</a></li><li><a href="/support/">Support</a></li><li><a href="/kontakt/">Kontakt</a></li></ul></nav></header></div><main id="inhalt" tabindex="-1"><section class="top field wrap" data-astro-cid-ncmz2egh><h1 data-astro-cid-ncmz2egh>Connexa ist eine Softwarefirma aus Sirnach.</h1><p class="lead" data-astro-cid-ncmz2egh>Wir entwickeln eigene Apps und bauen Websites, Apps und Software für andere. Seit Oktober 2024, zu zweit geführt, im Kanton Thurgau.</p></section><section class="pair field" aria-label="Geschäftsführung" data-astro-cid-ncmz2egh><div class="ray" data-lamp data-astro-cid-ncmz2egh><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" data-astro-cid-ncmz2egh><path d="M50 0L0 100V102H100V100z" fill="#fff" data-astro-cid-ncmz2egh></path></svg><img src="/_a/marco.DZ0-i2I5_Z1BU4p8.webp" srcset="/_a/marco.DZ0-i2I5_Z1BU4p8.webp 1x, /_a/marco.DZ0-i2I5_ZTsRLo.webp 2x" alt="Porträt von Marco Keller" loading="eager" data-astro-cid-ncmz2egh="true" decoding="async" width="260" height="260"><p data-astro-cid-ncmz2egh><b data-astro-cid-ncmz2egh>Marco Keller</b>Vorsitz der Geschäftsführung</p></div><div class="ray" data-lamp data-astro-cid-ncmz2egh><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" data-astro-cid-ncmz2egh><path d="M50 0L0 100V102H100V100z" fill="#fff" data-astro-cid-ncmz2egh></path></svg><img src="/_a/marius.CQIiLzEi_Z2gyhCP.webp" srcset="/_a/marius.CQIiLzEi_Z2gyhCP.webp 1x, /_a/marius.CQIiLzEi_ug6vV.webp 2x" alt="Porträt von Marius Jörger" loading="eager" data-astro-cid-ncmz2egh="true" decoding="async" width="260" height="260"><p data-astro-cid-ncmz2egh><b data-astro-cid-ncmz2egh>Marius Jörger</b>Geschäftsführung</p></div></section><section class="time section wrap" data-astro-cid-ncmz2egh><h2 data-astro-cid-ncmz2egh>Fünfzehn Apps seit August 2025</h2><ol style="--n:17" data-lamp data-astro-cid-ncmz2egh><li style="--c:1" data-astro-cid-ncmz2egh><time datetime="2025-08" data-astro-cid-ncmz2egh><span class="long" data-astro-cid-ncmz2egh>August <span data-astro-cid-ncmz2egh>2025</span></span><span class="short" aria-hidden="true" data-astro-cid-ncmz2egh>Aug<br data-astro-cid-ncmz2egh><b data-astro-cid-ncmz2egh>2025</b></span></time><ul data-astro-cid-ncmz2egh><li style="--i:0" data-astro-cid-ncmz2egh><a href="/apps/nomask/" title="NoMask" data-astro-cid-ncmz2egh><img src="/_a/nomask.CrzM0uBD_Z1g1J0K.webp" srcset="/_a/nomask.CrzM0uBD_Z1g1J0K.webp 1x, /_a/nomask.CrzM0uBD_Z1Lf9IJ.webp 2x, /_a/nomask.CrzM0uBD_Z1ufESR.webp 3x" alt loading="lazy" decoding="async" width="64" height="64" class="icon"><span data-astro-cid-ncmz2egh>NoMask</span></a></li></ul></li><li style="--c:3" data-astro-cid-ncmz2egh><time datetime="2025-10" data-astro-cid-ncmz2egh><span class="long" data-astro-cid-ncmz2egh>Oktober <span data-astro-cid-ncmz2egh>2025</span></span><span class="short" aria-hidden="true" data-astro-cid-ncmz2egh>Okt<br data-astro-cid-ncmz2egh><b data-astro-cid-ncmz2egh> </b></span></time><ul data-astro-cid-ncmz2egh><li style="--i:1" data-astro-cid-ncmz2egh><a href="/apps/bluelocation/" title="BlueLocation" data-astro-cid-ncmz2egh><img src="/_a/bluelocation.gy7A2_Os_Z1AQRmT.webp" srcset="/_a/bluelocation.gy7A2_Os_Z1AQRmT.webp 1x, /_a/bluelocation.gy7A2_Os_Z1VnQX3.webp 2x, /_a/bluelocation.gy7A2_Os_g8tFf.webp 3x" alt loading="lazy" decoding="async" width="64" height="64" class="icon"><span data-astro-cid-ncmz2egh>BlueLocation</span></a></li><li style="--i:2" data-astro-cid-ncmz2egh><a href="/apps/notruths-justdares/" title="NoTruths JustDares" data-astro-cid-ncmz2egh><img src="/_a/notruths-justdares.CTYmo5K8_1O8CNE.webp" srcset="/_a/notruths-justdares.CTYmo5K8_1O8CNE.webp 1x, /_a/notruths-justdares.CTYmo5K8_Zc4PBI.webp 2x, /_a/notruths-justdares.CTYmo5K8_Owv0L.webp 3x" alt loading="lazy" decoding="async" width="64" height="64" class="icon"><span data-astro-cid-ncmz2egh>NoTruths JustDares</span></a></li></ul></li><li style="--c:5" data-astro-cid-ncmz2egh><time datetime="2025-12" data-astro-cid-ncmz2egh><span class="long" data-astro-cid-ncmz2egh>Dezember <span data-astro-cid-ncmz2egh>2025</span></span><span class="short" aria-hidden="true" data-astro-cid-ncmz2egh>Dez<br data-astro-cid-ncmz2egh><b data-astro-cid-ncmz2egh> </b></span></time><ul data-astro-cid-ncmz2egh><li style="--i:3" data-astro-cid-ncmz2egh><a href="/apps/heartdistance/" title="HeartDistance" data-astro-cid-ncmz2egh><img src="/_a/heartdistance.BCUc8D23_Z2lu53T.webp" srcset="/_a/heartdistance.BCUc8D23_Z2lu53T.webp 1x, /_a/heartdistance.BCUc8D23_1CqP3l.webp 2x, /_a/heartdistance.BCUc8D23_23h8gU.webp 3x" alt loading="lazy" decoding="async" width="64" height="64" class="icon"><span data-astro-cid-ncmz2egh>HeartDistance</span></a></li></ul></li><li style="--c:6" data-astro-cid-ncmz2egh><time datetime="2026-01" data-astro-cid-ncmz2egh><span class="long" data-astro-cid-ncmz2egh>Januar <span data-astro-cid-ncmz2egh>2026</span></span><span class="short" aria-hidden="true" data-astro-cid-ncmz2egh>Jan<br data-astro-cid-ncmz2egh><b data-astro-cid-ncmz2egh>2026</b></span></time><ul data-astro-cid-ncmz2egh><li style="--i:4" data-astro-cid-ncmz2egh><a href="/apps/bluetooth-finder/" title="Bluetooth Finder" data-astro-cid-ncmz2egh><img src="/_a/bluetooth-finder.IzzbDnf9_2qBQfO.webp" srcset="/_a/bluetooth-finder.IzzbDnf9_2qBQfO.webp 1x, /_a/bluetooth-finder.IzzbDnf9_Z1fk3At.webp 2x, /_a/bluetooth-finder.IzzbDnf9_Zuf9Xj.webp 3x" alt loading="lazy" decoding="async" width="64" height="64" class="icon"><span data-astro-cid-ncmz2egh>Bluetooth Finder</span></a></li></ul></li><li style="--c:8" data-astro-cid-ncmz2egh><time datetime="2026-03" data-astro-cid-ncmz2egh><span class="long" data-astro-cid-ncmz2egh>März <span data-astro-cid-ncmz2egh>2026</span></span><span class="short" aria-hidden="true" data-astro-cid-ncmz2egh>Mär<br data-astro-cid-ncmz2egh><b data-astro-cid-ncmz2egh> </b></span></time><ul data-astro-cid-ncmz2egh><li style="--i:5" data-astro-cid-ncmz2egh><a href="/apps/collective-ai/" title="Collective AI" data-astro-cid-ncmz2egh><img src="/_a/collective-ai.BJSk5HE2_Z1nGyBv.webp" srcset="/_a/collective-ai.BJSk5HE2_Z1nGyBv.webp 1x, /_a/collective-ai.BJSk5HE2_YSW3V.webp 2x, /_a/collective-ai.BJSk5HE2_1pJfhv.webp 3x" alt loading="lazy" decoding="async" width="64" height="64" class="icon"><span data-astro-cid-ncmz2egh>Collective AI</span></a></li><li style="--i:6" data-astro-cid-ncmz2egh><a href="/apps/krypta/" title="Krypta" data-astro-cid-ncmz2egh><img src="/_a/krypta.D_XyuLas_ZSR5A3.webp" srcset="/_a/krypta.D_XyuLas_ZSR5A3.webp 1x, /_a/krypta.D_XyuLas_ZFJpiK.webp 2x, /_a/krypta.D_XyuLas_ZoJUsS.webp 3x" alt loading="lazy" decoding="async" width="64" height="64" class="icon"><span data-astro-cid-ncmz2egh>Krypta</span></a></li><li style="--i:7" data-astro-cid-ncmz2egh><a href="/apps/thinknode/" title="ThinkNode" data-astro-cid-ncmz2egh><img src="/_a/thinknode.CpOx6WTK_2jclYR.webp" srcset="/_a/thinknode.CpOx6WTK_2jclYR.webp 1x, /_a/thinknode.CpOx6WTK_FvFim.webp 2x, /_a/thinknode.CpOx6WTK_24bbMz.webp 3x" alt loading="lazy" decoding="async" width="64" height="64" class="icon"><span data-astro-cid-ncmz2egh>ThinkNode</span></a></li></ul></li><li style="--c:9" data-astro-cid-ncmz2egh><time datetime="2026-04" data-astro-cid-ncmz2egh><span class="long" data-astro-cid-ncmz2egh>April <span data-astro-cid-ncmz2egh>2026</span></span><span class="short" aria-hidden="true" data-astro-cid-ncmz2egh>Apr<br data-astro-cid-ncmz2egh><b data-astro-cid-ncmz2egh> </b></span></time><ul data-astro-cid-ncmz2egh><li style="--i:8" data-astro-cid-ncmz2egh><a href="/apps/allmind/" title="AllMind AI" data-astro-cid-ncmz2egh><img src="/_a/allmind.DRI3XYUM_9ifFQ.webp" srcset="/_a/allmind.DRI3XYUM_9ifFQ.webp 1x, /_a/allmind.DRI3XYUM_emwWr.webp 2x, /_a/allmind.DRI3XYUM_1VSIS1.webp 3x" alt loading="lazy" decoding="async" width="64" height="64" class="icon"><span data-astro-cid-ncmz2egh>AllMind AI</span></a></li><li style="--i:9" data-astro-cid-ncmz2egh><a href="/apps/levelup-english/" title="LevelUp English B2" data-astro-cid-ncmz2egh><img src="/_a/levelup-english.BYpkadjX_Z12Ezxx.webp" srcset="/_a/levelup-english.BYpkadjX_Z12Ezxx.webp 1x, /_a/levelup-english.BYpkadjX_HFRwD.webp 2x, /_a/levelup-english.BYpkadjX_Z1Ojit5.webp 3x" alt loading="lazy" decoding="async" width="64" height="64" class="icon"><span data-astro-cid-ncmz2egh>LevelUp English B2</span></a></li></ul></li><li style="--c:12" data-astro-cid-ncmz2egh><time datetime="2026-07" data-astro-cid-ncmz2egh><span class="long" data-astro-cid-ncmz2egh>Juli <span data-astro-cid-ncmz2egh>2026</span></span><span class="short" aria-hidden="true" data-astro-cid-ncmz2egh>Jul<br data-astro-cid-ncmz2egh><b data-astro-cid-ncmz2egh> </b></span></time><ul data-astro-cid-ncmz2egh><li style="--i:10" data-astro-cid-ncmz2egh><a href="/apps/fakecheck/" title="FakeCheck" data-astro-cid-ncmz2egh><img src="/_a/fakecheck.UWORBoFV_5O9tp.webp" srcset="/_a/fakecheck.UWORBoFV_5O9tp.webp 1x, /_a/fakecheck.UWORBoFV_Z20FN2I.webp 2x, /_a/fakecheck.UWORBoFV_ZC1hxv.webp 3x" alt loading="lazy" decoding="async" width="64" height="64" class="icon"><span data-astro-cid-ncmz2egh>FakeCheck</span></a></li></ul></li><li style="--c:15" data-astro-cid-ncmz2egh><time datetime="2026-10" data-astro-cid-ncmz2egh><span class="long" data-astro-cid-ncmz2egh>Oktober <span data-astro-cid-ncmz2egh>2026</span></span><span class="short" aria-hidden="true" data-astro-cid-ncmz2egh>Okt<br data-astro-cid-ncmz2egh><b data-astro-cid-ncmz2egh> </b></span></time><ul data-astro-cid-ncmz2egh><li style="--i:11" data-astro-cid-ncmz2egh><a href="/apps/quiet/" title="Quiet" data-astro-cid-ncmz2egh><img src="/_a/quiet.BJpGLkoD_1xY5MH.webp" srcset="/_a/quiet.BJpGLkoD_1xY5MH.webp 1x, /_a/quiet.BJpGLkoD_ZAROde.webp 2x, /_a/quiet.BJpGLkoD_7iA8P.webp 3x" alt loading="lazy" decoding="async" width="64" height="64" class="icon"><span data-astro-cid-ncmz2egh>Quiet</span></a></li></ul></li><li style="--c:16" data-astro-cid-ncmz2egh><time datetime="2026-11" data-astro-cid-ncmz2egh><span class="long" data-astro-cid-ncmz2egh>November <span data-astro-cid-ncmz2egh>2026</span></span><span class="short" aria-hidden="true" data-astro-cid-ncmz2egh>Nov<br data-astro-cid-ncmz2egh><b data-astro-cid-ncmz2egh> </b></span></time><ul data-astro-cid-ncmz2egh><li style="--i:12" data-astro-cid-ncmz2egh><a href="/apps/sparecam/" title="SpareCam" data-astro-cid-ncmz2egh><img src="/_a/sparecam.BDkfo1fy_ZQkD1L.webp" srcset="/_a/sparecam.BDkfo1fy_ZQkD1L.webp 1x, /_a/sparecam.BDkfo1fy_Z1xh5li.webp 2x, /_a/sparecam.BDkfo1fy_Z16UhSh.webp 3x" alt loading="lazy" decoding="async" width="64" height="64" class="icon"><span data-astro-cid-ncmz2egh>SpareCam</span></a></li></ul></li><li style="--c:17" data-astro-cid-ncmz2egh><time datetime="2026-12" data-astro-cid-ncmz2egh><span class="long" data-astro-cid-ncmz2egh>Dezember <span data-astro-cid-ncmz2egh>2026</span></span><span class="short" aria-hidden="true" data-astro-cid-ncmz2egh>Dez<br data-astro-cid-ncmz2egh><b data-astro-cid-ncmz2egh> </b></span></time><ul data-astro-cid-ncmz2egh><li style="--i:13" data-astro-cid-ncmz2egh><a href="/apps/hideout/" title="Hideout" data-astro-cid-ncmz2egh><img src="/_a/hideout.CFySbqKY_ZlLsSP.webp" srcset="/_a/hideout.CFySbqKY_ZlLsSP.webp 1x, /_a/hideout.CFySbqKY_ZiqFI6.webp 2x, /_a/hideout.CFySbqKY_1p5vct.webp 3x" alt loading="lazy" decoding="async" width="64" height="64" class="icon"><span data-astro-cid-ncmz2egh>Hideout</span></a></li><li style="--i:14" data-astro-cid-ncmz2egh><a href="/apps/autocam/" title="Autocam" data-astro-cid-ncmz2egh><img src="/_a/autocam.C3fZv-5D_Z2aNs04.webp" srcset="/_a/autocam.C3fZv-5D_Z2aNs04.webp 1x, /_a/autocam.C3fZv-5D_ZMfCRV.webp 2x, /_a/autocam.C3fZv-5D_Ugy2D.webp 3x" alt loading="lazy" decoding="async" width="64" height="64" class="icon"><span data-astro-cid-ncmz2egh>Autocam</span></a></li></ul></li></ol></section><section class="ways wrap" data-astro-cid-ncmz2egh><div data-astro-cid-ncmz2egh><h2 data-astro-cid-ncmz2egh>Wie wir arbeiten</h2><p data-astro-cid-ncmz2egh>Die meisten unserer Apps lösen genau ein Problem, viele davon ganz ohne Konto. Was eine App nicht wissen muss, fragt sie nicht. Und was sie kostet, steht auf ihrer Seite, bevor du sie lädst.</p><p data-astro-cid-ncmz2egh>Wir entwickeln, gestalten und betreuen alles selbst. Deshalb landet eine Frage zum Datenschutz oder ein Fehler, den du meldest, direkt bei denen, die ihn beheben können.</p></div><div id="presse" data-astro-cid-ncmz2egh><h2 data-astro-cid-ncmz2egh>Für Medien</h2><p data-astro-cid-ncmz2egh>Fragen beantworten wir unter <a href="mailto:press@connexa-gmbh.ch?subject=Medienanfrage" data-astro-cid-ncmz2egh>press@connexa-gmbh.ch</a>. Das Logo darfst du in redaktionellen Beiträgen verwenden, bitte unverändert.</p><p data-astro-cid-ncmz2egh><a href="/connexa-logo.svg" download data-astro-cid-ncmz2egh>Logo als SVG</a><br data-astro-cid-ncmz2egh><a href="/connexa-logo.png" download data-astro-cid-ncmz2egh>Logo als PNG</a></p><p data-astro-cid-ncmz2egh>Connexa GmbH, Wilerstrasse 82, 8370&nbsp;Sirnach. Eingetragen im Handelsregister Thurgau am 28.&nbsp;Oktober&nbsp;2024, CHE-196.465.062.</p></div></section><div class="gap" data-astro-cid-ncmz2egh></div><section class="contact field section wrap" data-astro-cid-he3spzz3><h2 data-astro-cid-he3spzz3>Erzähl uns, was du vorhast.</h2><div data-astro-cid-he3spzz3><p class="lead" data-astro-cid-he3spzz3>Wir antworten in der Regel innert 24 Stunden an Werktagen, mit einer ehrlichen Einschätzung und einem Preisrahmen.</p><div class="actions" data-astro-cid-he3spzz3><a class="btn" href="/kontakt/" data-astro-cid-he3spzz3>Projekt anfragen</a><a class="mail" href="mailto:info@connexa-gmbh.ch?subject=Projektanfrage" data-astro-cid-he3spzz3>info@connexa-gmbh.ch</a></div></div></section></main><footer class="footer wrap"><div class="cols"><div class="mark"><svg viewBox="0 0 624 792" fill="currentColor" aria-hidden="true"><circle cx="227" cy="60" r="27"></circle><circle cx="312" cy="43" r="27"></circle><circle cx="397.5" cy="60" r="27"></circle><path d="M252.5 130 16 639 67 707zM312 130 272 776H352zM371.5 130 608 639 557 707z"></path></svg><address>Connexa GmbH<br>Wilerstrasse 82<br>8370 Sirnach<br>Schweiz<br><a href="mailto:info@connexa-gmbh.ch">info@connexa-gmbh.ch</a></address></div><nav class="apps" aria-labelledby="f-apps"><h2 id="f-apps"><a href="/apps/">Apps</a></h2><ul class="two"><li><a href="/apps/heartdistance/">HeartDistance</a></li><li><a href="/apps/krypta/">Krypta</a></li><li><a href="/apps/nomask/">NoMask</a></li><li><a href="/apps/hideout/">Hideout</a></li><li><a href="/apps/sparecam/">SpareCam</a></li><li><a href="/apps/autocam/">Autocam</a></li><li><a href="/apps/fakecheck/">FakeCheck</a></li><li><a href="/apps/allmind/">AllMind AI</a></li><li><a href="/apps/collective-ai/">Collective AI</a></li><li><a href="/apps/quiet/">Quiet</a></li><li><a href="/apps/thinknode/">ThinkNode</a></li><li><a href="/apps/levelup-english/">LevelUp English B2</a></li><li><a href="/apps/bluelocation/">BlueLocation</a></li><li><a href="/apps/notruths-justdares/">NoTruths JustDares</a></li><li><a href="/apps/bluetooth-finder/">Bluetooth Finder</a></li></ul></nav><nav aria-labelledby="f-firm"><h2 id="f-firm">Firma</h2><ul><li><a href="/leistungen/">Leistungen</a></li><li><a href="/ueber-uns/">Über uns</a></li><li><a href="/support/">Support</a></li><li><a href="/kontakt/">Kontakt</a></li></ul></nav><nav aria-labelledby="f-legal"><h2 id="f-legal">Rechtliches</h2><ul><li><a href="/impressum/">Impressum</a></li><li><a href="/datenschutz/">Datenschutz</a></li><li><a href="/agb/">AGB</a></li><li><a href="/cookies/">Cookies</a></li><li><a href="/kinderschutz/">Kinderschutz</a></li><li><a href="/community/">Community-Regeln</a></li><li><a href="/barrierefreiheit/">Barrierefreiheit</a></li><li><a href="/datenanfrage/">Datenanfrage</a></li></ul></nav></div><p class="end">© 2026 Connexa GmbH</p></footer><script type="module" src="/_a/Base.astro_astro_type_script_index_0_lang.iYBMVvas.js"></script><script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.*"}}]},"eagerness":"moderate"}]}</script></body></html>

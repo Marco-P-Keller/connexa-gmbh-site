@@ -1,0 +1,36 @@
+# Connexa GmbH
+
+> Softwarefirma aus Sirnach (Kanton Thurgau, Schweiz). Entwickelt eigene Apps und baut Websites, Apps und Software im Auftrag.
+
+Kontakt: info@connexa-gmbh.ch. Adresse: Wilerstrasse 82, 8370 Sirnach. UID CHE-196.465.062.
+
+## Angebot
+
+- [Leistungen](https://connexa-gmbh.ch/leistungen/): Websites ab CHF 250, Apps ab CHF 500, Software auf Anfrage. Fixer Preis, 30 Prozent beim Start, 70 Prozent bei der Ablieferung.
+- [Kontakt](https://connexa-gmbh.ch/kontakt/)
+- [Über uns](https://connexa-gmbh.ch/ueber-uns/)
+
+## Apps
+
+- [HeartDistance](https://connexa-gmbh.ch/apps/heartdistance/): HeartDistance bringt dein Foto auf den Home-Bildschirm deines Menschen und zeigt, wie weit ihr auseinander seid. Gratis für iPhone, iPad und Android. Preis: Gratis.
+- [Krypta](https://connexa-gmbh.ch/apps/krypta/): Krypta ist ein Messenger mit Ende-zu-Ende-Verschlüsselung, ohne Telefonnummer, ohne E-Mail, ohne Tracker und ohne Werbung. Gratis für iPhone. Preis: Gratis.
+- [NoMask](https://connexa-gmbh.ch/apps/nomask/): NoMask ist ein soziales Netzwerk mit Beiträgen, die an ihren Ort gebunden sind und nach 24 Stunden verschwinden. Ohne Werbung. Für iPhone, ab 18 Jahren. Preis: Gratis.
+- [Hideout](https://connexa-gmbh.ch/apps/hideout/): Hideout versteckt private Fotos und Videos hinter einem Code oder Face ID. Originale bleiben Byte für Byte erhalten. Ohne Konto, ohne Werbung, ohne Abo. Preis: Gratis.
+- [SpareCam](https://connexa-gmbh.ch/apps/sparecam/): SpareCam macht aus einem alten iPhone oder iPad eine Überwachungs- und Haustierkamera. Direkte, verschlüsselte Verbindung, ohne Cloud und ohne Konto. Gratis. Preis: Gratis.
+- [Autocam](https://connexa-gmbh.ch/apps/autocam/): Autocam fotografiert freihändig: im Intervall, per Geste oder wenn alle lächeln. Es stoppt von selbst und wählt die besten Fotos aus. Für iPhone. Preis: Gratis.
+- [FakeCheck](https://connexa-gmbh.ch/apps/fakecheck/): FakeCheck prüft Bilder und Links auf KI-Fakes und sagt dir, ob etwas echt, gefälscht oder unsicher ist. Zehn Checks pro Woche sind gratis, ohne Konto. Preis: Gratis.
+- [AllMind AI](https://connexa-gmbh.ch/apps/allmind/): AllMind AI wählt für jede Frage ein passendes KI-Modell und sagt dir, warum. Über 30 Modelle, Verlauf nur auf deinem Gerät. Für iPhone und iPad. Preis: Gratis.
+- [Collective AI](https://connexa-gmbh.ch/apps/collective-ai/): Collective AI befragt drei KI-Modelle gleichzeitig und fasst ihre Antworten zusammen, per Synthese, Debatte oder Abstimmung. Für iPhone und iPad. Preis: Gratis.
+- [Quiet](https://connexa-gmbh.ch/apps/quiet/): Quiet zeigt Instagrams mobile Website ohne Reels und Explore und schliesst, wenn deine Minuten für heute aufgebraucht sind. Gratis für iPhone. Preis: Gratis.
+- [ThinkNode](https://connexa-gmbh.ch/apps/thinknode/): ThinkNode ist eine App für Mindmaps und Concept Maps: freie Fläche, eigene Formen und Pfeile, gemeinsame Bearbeitung in Echtzeit, Export als PNG und PDF. Preis: CHF 1.
+- [LevelUp English B2](https://connexa-gmbh.ch/apps/levelup-english/): LevelUp English B2 übt Reading, Use of English, Listening, Writing und Speaking, mit Probeprüfungen, Erklärungen und Fortschritt. Für iPhone und iPad. Preis: CHF 4.
+- [BlueLocation](https://connexa-gmbh.ch/apps/bluelocation/): BlueLocation hilft dir, verlegte Bluetooth-Geräte zu finden: mit Pfeil, geschätzter Entfernung und einer Anzeige, wie zuverlässig die Messung ist. Preis: CHF 2.
+- [NoTruths JustDares](https://connexa-gmbh.ch/apps/notruths-justdares/): NoTruths JustDares ist ein Partyspiel mit über 300 Mutproben in vier Stufen, mit Punkten und Rangliste. Ohne Internet, ohne Werbung. Ab 18 Jahren. Preis: CHF 1.
+- [Bluetooth Finder](https://connexa-gmbh.ch/apps/bluetooth-finder/): Bluetooth Finder & Tracker listet Geräte in deiner Nähe und führt dich über die Signalstärke zu verlegten Kopfhörern. Funktioniert ohne Internet. Preis: CHF 1.
+
+## Hilfe und Rechtliches
+
+- [Support](https://connexa-gmbh.ch/support/)
+- [Datenschutz](https://connexa-gmbh.ch/datenschutz/)
+- [AGB](https://connexa-gmbh.ch/agb/)
+- [Impressum](https://connexa-gmbh.ch/impressum/)

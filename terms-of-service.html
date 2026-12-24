@@ -1,147 +1,30 @@
-<!DOCTYPE html>
-<html lang="de" class="js">
-<head>
-  <meta charset="UTF-8"/>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <meta name="theme-color" content="#05060A"/>
-  <title>Nutzungsbedingungen — Connexa GmbH</title>
-  <meta name="description" content="Allgemeine Nutzungsbedingungen der Connexa GmbH für Webseite und mobile Apps."/>
-  <link rel="icon" href="LogoV1.jpg" type="image/jpeg"/>
-  <link rel="stylesheet" href="styles.css"/>
-  <link rel="preconnect" href="https://fonts.googleapis.com"/>
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet"/>
-  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
-  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
-  <script defer src="https://cdn.jsdelivr.net/npm/lenis@1.0.42/dist/lenis.min.js"></script>
-</head>
-<body>
+<!DOCTYPE html><html lang="de-CH" style="background:#fff"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><script>
+      /* Bewegung nur, wenn sie erwünscht ist und der Browser sie beherrscht. Meldet sich motion.ts nicht, bleibt die ruhige Fassung. */
+      (function (d) {
+        if (!matchMedia('(prefers-reduced-motion: no-preference)').matches || !window.CSS || !CSS.supports('height', '100lvh') || !CSS.supports('overflow', 'clip')) return;
+        d.classList.add('motion');
+        addEventListener('load', function () { setTimeout(function () { d.dataset.motion || d.classList.remove('motion'); }, 2500); });
 
-<a href="#main" class="skip-link">Skip to content</a>
-<div class="reading-progress" aria-hidden="true"></div>
-
-<main id="main">
-
-<section class="page-hero">
-  <div class="page-hero__inner u-reveal">
-    <span class="eyebrow">Rechtliches</span>
-    <h1>Nutzungs<span class="serif">bedingungen.</span></h1>
-    <p>Die rechtlichen Rahmenbedingungen für die Nutzung der Connexa-Plattform und unserer Apps.</p>
-  </div>
-</section>
-
-<section class="section section--light">
-  <div class="legal-layout u-reveal">
-    <aside class="legal-toc" aria-label="Inhaltsverzeichnis">
-      <div class="legal-toc__title">Inhalt</div>
-      <ul>
-        <li><a href="#1-geltungsbereich">1. Geltungsbereich</a></li>
-        <li><a href="#2-leistungsbeschreibung">2. Leistungsbeschreibung</a></li>
-        <li><a href="#3-nutzerkonto">3. Nutzerkonto</a></li>
-        <li><a href="#4-nutzerpflichten-und-verbotene-verhaltensweisen">4. Nutzerpflichten und verbotene Verhaltensweisen</a></li>
-        <li><a href="#5-geistiges-eigentum">5. Geistiges Eigentum</a></li>
-        <li><a href="#6-haftungsausschluss">6. Haftungsausschluss</a></li>
-        <li><a href="#7-kundigung-und-kontoloschung">7. Kündigung und Kontolöschung</a></li>
-        <li><a href="#8-anderungen-der-nutzungsbedingungen">8. Änderungen der Nutzungsbedingungen</a></li>
-        <li><a href="#9-anwendbares-recht-und-gerichtsstand">9. Anwendbares Recht und Gerichtsstand</a></li>
-        <li><a href="#10-kontakt">10. Kontakt</a></li>
-      </ul>
-    </aside>
-    <div class="legal-content">
-      <p class="legal-meta">Letzte Aktualisierung: April 2025 · Connexa GmbH</p>
-<div class="callout">
-    <strong>App-spezifische Nutzungsbedingungen:</strong> &nbsp;
-    <a href="terms/just100.html">Just100</a> &nbsp;·&nbsp;
-    <a href="terms/allmind.html">AllMind AI</a> &nbsp;·&nbsp;
-    <a href="terms/krypta.html">Krypta ECC</a>
-  </div>
-
-  
-    <h2 id="1-geltungsbereich">1. Geltungsbereich</h2>
-    <p>Diese Allgemeinen Nutzungsbedingungen (AGB) gelten für alle Dienste, Websites und Mobile Apps der <strong>Connexa GmbH</strong>, Wilerstrasse 82, 8370 Sirnach, Schweiz (nachfolgend «Connexa»). Mit der Nutzung unserer Dienste akzeptierst du diese Bedingungen.</p>
-  
-
-  
-    <h2 id="2-leistungsbeschreibung">2. Leistungsbeschreibung</h2>
-    <p>Connexa GmbH entwickelt und betreibt Mobile Apps sowie zugehörige Webdienste. Die jeweiligen Funktionen sind in den app-spezifischen Nutzungsbedingungen beschrieben. Connexa behält sich vor, Dienste weiterzuentwickeln, zu verändern oder einzustellen.</p>
-  
-
-  
-    <h2 id="3-nutzerkonto">3. Nutzerkonto</h2>
-    <ul>
-      <li>Du bist für die Sicherheit deines Kontos verantwortlich</li>
-      <li>Du darfst dein Konto nicht an Dritte übertragen</li>
-      <li>Bei Verdacht auf unbefugten Zugriff informiere uns sofort: <a href="mailto:security@connexa-gmbh.ch">security@connexa-gmbh.ch</a></li>
-      <li>Pro Person ist ein Konto zulässig</li>
-    </ul>
-  
-
-  
-    <h2 id="4-nutzerpflichten-und-verbotene-verhaltensweisen">4. Nutzerpflichten und verbotene Verhaltensweisen</h2>
-    <p>Du verpflichtest dich, unsere Dienste nicht zu nutzen für:</p>
-    <ul>
-      <li>Verbreitung von illegalen, beleidigenden, diskriminierenden oder schädlichen Inhalten</li>
-      <li>Belästigung, Bedrohung oder Schädigung anderer Nutzer</li>
-      <li>Spam, Phishing oder andere betrügerische Aktivitäten</li>
-      <li>Verbreitung von Malware oder Schadsoftware</li>
-      <li>Umgehung von Sicherheitsmassnahmen</li>
-      <li>Automatisiertes Auslesen von Daten (Scraping)</li>
-      <li>Verletzung von Rechten Dritter (Urheberrecht, Persönlichkeitsrechte)</li>
-    </ul>
-  
-
-  
-    <h2 id="5-geistiges-eigentum">5. Geistiges Eigentum</h2>
-    <p>Alle Rechte an den Connexa-Diensten, Apps, Designs und Inhalten liegen bei Connexa GmbH oder ihren Lizenzgebern. Du erhältst eine nicht-exklusive, nicht-übertragbare Lizenz zur persönlichen Nutzung der Dienste.</p>
-    <p style="margin-top:0.75rem;">Von dir erstellte Inhalte bleiben dein Eigentum. Du räumst Connexa jedoch das Recht ein, diese Inhalte zur Bereitstellung des Dienstes zu verarbeiten und zu speichern.</p>
-  
-
-  
-    <h2 id="6-haftungsausschluss">6. Haftungsausschluss</h2>
-    <p>Connexa GmbH erbringt ihre Dienste nach bestem Wissen und Gewissen. Folgendes ist ausgeschlossen:</p>
-    <ul>
-      <li>Haftung für Schäden durch Systemausfälle oder Datenverlust (ausser bei grobem Verschulden)</li>
-      <li>Garantie der ununterbrochenen Verfügbarkeit der Dienste</li>
-      <li>Haftung für Inhalte, die von Nutzern erstellt wurden</li>
-    </ul>
-    <p style="margin-top:0.75rem;">Die gesetzliche Haftung für Personenschäden und bei Vorsatz bleibt unberührt.</p>
-  
-
-  
-    <h2 id="7-kundigung-und-kontoloschung">7. Kündigung und Kontolöschung</h2>
-    <p>Du kannst dein Konto jederzeit in der App oder per E-Mail kündigen. Connexa kann Konten bei schwerwiegenden Verstössen gegen diese AGB sperren oder löschen. Bei Kündigung werden deine Daten gemäss Datenschutzerklärung gelöscht.</p>
-  
-
-  
-    <h2 id="8-anderungen-der-nutzungsbedingungen">8. Änderungen der Nutzungsbedingungen</h2>
-    <p>Connexa behält sich vor, diese AGB anzupassen. Wesentliche Änderungen werden mindestens 30 Tage im Voraus per E-Mail oder In-App-Benachrichtigung angekündigt. Durch die Weiternutzung nach Änderungsankündigung akzeptierst du die neuen Bedingungen.</p>
-  
-
-  
-    <h2 id="9-anwendbares-recht-und-gerichtsstand">9. Anwendbares Recht und Gerichtsstand</h2>
-    <p>Diese Nutzungsbedingungen unterstehen Schweizer Recht. Gerichtsstand ist Sirnach, Kanton Thurgau, Schweiz. Für Verbraucher in der EU gelten zusätzlich die zwingenden Verbraucherschutzvorschriften des jeweiligen EU-Mitgliedstaats.</p>
-  
-
-  
-    <h2 id="10-kontakt">10. Kontakt</h2>
-    <p><strong>Connexa GmbH</strong><br>Wilerstrasse 82, 8370 Sirnach<br>E-Mail: <a href="mailto:info@connexa-gmbh.ch">info@connexa-gmbh.ch</a></p>
-    </div>
-  </div>
-</section>
-
-<section class="final-cta">
-  <div class="final-cta__inner u-reveal">
-    <h2>Fragen? <span class="serif">Schreib uns.</span></h2>
-    <p>Unser Datenschutzteam antwortet persönlich — auf Deutsch, Französisch oder Englisch.</p>
-    <div class="cluster">
-      <a href="mailto:privacy@connexa-gmbh.ch" class="btn btn--primary" data-magnetic>privacy@connexa-gmbh.ch</a>
-      <a href="contact.html" class="btn btn--secondary" data-magnetic>Kontakt</a>
-    </div>
-  </div>
-</section>
-
-</main>
-
-<script src="shared.js"></script>
-</body>
-</html>
+        /* Seitenwechsel zu einer App: Ihr Symbol fliegt mit und wird auf der neuen Seite zur Lampe (Regeln in global.css). */
+        var lamp;
+        var name = function (icon, change) {
+          icon.style.viewTransitionName = 'lamp';
+          var done = function () { icon.style.viewTransitionName = ''; };
+          change.finished.then(done, done);
+        };
+        addEventListener('click', function (e) {
+          var a = e.target.closest('a[href^="/apps/"]');
+          lamp = a && (a.querySelector('.icon') || (a.closest('[data-vt]') || a).querySelector('.icon'));
+        }, true);
+        addEventListener('pageswap', function (e) { if (e.viewTransition && lamp) name(lamp, e.viewTransition); });
+        addEventListener('pagereveal', function (e) {
+          var icon = e.viewTransition && document.querySelector('.show .scene .icon');
+          var r = icon && icon.getBoundingClientRect();
+          if (!r || r.bottom < 0) return;
+          d.dataset.via = 'lamp';
+          d.style.setProperty('--vx', r.left + r.width / 2 + 'px');
+          d.style.setProperty('--vy', r.top + r.height / 2 + 'px');
+          name(icon, e.viewTransition);
+        });
+      })(document.documentElement);
+    </script><title>Allgemeine Geschäftsbedingungen | Connexa GmbH</title><meta name="description" content="Bedingungen der Connexa GmbH für Aufträge und für die Nutzung unserer Apps: Offerte, Zahlung, Garantie, Rechte, Haftung, Konto und Abos."><link rel="canonical" href="https://connexa-gmbh.ch/agb/"><link rel="preload" href="/_a/jost-latin.BzT6BTit.woff2" as="font" type="font/woff2" crossorigin><link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" href="/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#fff"><meta property="og:type" content="website"><meta property="og:site_name" content="Connexa GmbH"><meta property="og:locale" content="de_CH"><meta property="og:title" content="Allgemeine Geschäftsbedingungen | Connexa GmbH"><meta property="og:description" content="Bedingungen der Connexa GmbH für Aufträge und für die Nutzung unserer Apps: Offerte, Zahlung, Garantie, Rechte, Haftung, Konto und Abos."><meta property="og:url" content="https://connexa-gmbh.ch/agb/"><meta property="og:image" content="https://connexa-gmbh.ch/og/connexa.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="/_a/Base.BExHLQ3l.css"><link rel="stylesheet" href="/_a/DocPage.CETu-YTi.css"></head><body><a class="skip" href="#inhalt">Zum Inhalt</a><div><header class="header wrap"><a class="brand" href="/" aria-label="Connexa, zur Startseite"><svg viewBox="0 0 624 792" fill="currentColor" aria-hidden="true"><circle cx="227" cy="60" r="27"></circle><circle cx="312" cy="43" r="27"></circle><circle cx="397.5" cy="60" r="27"></circle><path d="M252.5 130 16 639 67 707zM312 130 272 776H352zM371.5 130 608 639 557 707z"></path></svg>Connexa</a><button class="menu-btn" type="button" popovertarget="nav">Menü</button><nav class="nav" id="nav" popover aria-label="Hauptnavigation"><button class="menu-btn close" type="button" popovertarget="nav" popovertargetaction="hide">Schliessen</button><ul><li><a href="/apps/">Apps</a></li><li><a href="/leistungen/">Leistungen</a></li><li><a href="/ueber-uns/">Über uns</a></li><li><a href="/support/">Support</a></li><li><a href="/kontakt/">Kontakt</a></li></ul></nav></header></div><main id="inhalt" tabindex="-1"><div class="doc wrap" data-astro-cid-ecugnumn><header data-astro-cid-ecugnumn><h1 data-astro-cid-ecugnumn>AGB</h1><p class="lead" data-astro-cid-ecugnumn>Allgemeine Geschäftsbedingungen der Connexa GmbH. Ziffern 2 bis 8 gelten für Aufträge an uns, Ziffern 9 bis 14 für die Nutzung unserer Apps.</p><p class="muted date" data-astro-cid-ecugnumn>Stand 23. Dezember 2026</p></header><nav class="toc" aria-label="Auf dieser Seite" data-astro-cid-ecugnumn><h2 data-astro-cid-ecugnumn>Auf dieser Seite</h2><ul data-astro-cid-ecugnumn><li data-astro-cid-ecugnumn><a href="#geltung" data-astro-cid-ecugnumn>1. Geltung</a></li><li data-astro-cid-ecugnumn><a href="#offerte" data-astro-cid-ecugnumn>2. Offerte und Preise</a></li><li data-astro-cid-ecugnumn><a href="#zahlung" data-astro-cid-ecugnumn>3. Zahlung</a></li><li data-astro-cid-ecugnumn><a href="#garantie" data-astro-cid-ecugnumn>4. Garantie und Nachbesserung</a></li><li data-astro-cid-ecugnumn><a href="#mitwirkung" data-astro-cid-ecugnumn>5. Was wir von dir brauchen</a></li><li data-astro-cid-ecugnumn><a href="#rechte" data-astro-cid-ecugnumn>6. Rechte am Ergebnis</a></li><li data-astro-cid-ecugnumn><a href="#haftung-auftraege" data-astro-cid-ecugnumn>7. Haftung bei Aufträgen</a></li><li data-astro-cid-ecugnumn><a href="#wartung" data-astro-cid-ecugnumn>8. Wartung und Vertragsende</a></li><li data-astro-cid-ecugnumn><a href="#apps" data-astro-cid-ecugnumn>9. Nutzung unserer Apps</a></li><li data-astro-cid-ecugnumn><a href="#konto" data-astro-cid-ecugnumn>10. Dein Konto</a></li><li data-astro-cid-ecugnumn><a href="#regeln" data-astro-cid-ecugnumn>11. Was nicht erlaubt ist</a></li><li data-astro-cid-ecugnumn><a href="#inhalte" data-astro-cid-ecugnumn>12. Deine Inhalte</a></li><li data-astro-cid-ecugnumn><a href="#kaeufe" data-astro-cid-ecugnumn>13. Käufe und Abos</a></li><li data-astro-cid-ecugnumn><a href="#haftung-apps" data-astro-cid-ecugnumn>14. Haftung bei Apps</a></li><li data-astro-cid-ecugnumn><a href="#aenderungen" data-astro-cid-ecugnumn>15. Änderungen dieser Bedingungen</a></li><li data-astro-cid-ecugnumn><a href="#recht" data-astro-cid-ecugnumn>16. Recht und Gerichtsstand</a></li></ul></nav><details class="toc-small" data-astro-cid-ecugnumn><summary data-astro-cid-ecugnumn>Auf dieser Seite</summary><ul data-astro-cid-ecugnumn><li data-astro-cid-ecugnumn><a href="#geltung" data-astro-cid-ecugnumn>1. Geltung</a></li><li data-astro-cid-ecugnumn><a href="#offerte" data-astro-cid-ecugnumn>2. Offerte und Preise</a></li><li data-astro-cid-ecugnumn><a href="#zahlung" data-astro-cid-ecugnumn>3. Zahlung</a></li><li data-astro-cid-ecugnumn><a href="#garantie" data-astro-cid-ecugnumn>4. Garantie und Nachbesserung</a></li><li data-astro-cid-ecugnumn><a href="#mitwirkung" data-astro-cid-ecugnumn>5. Was wir von dir brauchen</a></li><li data-astro-cid-ecugnumn><a href="#rechte" data-astro-cid-ecugnumn>6. Rechte am Ergebnis</a></li><li data-astro-cid-ecugnumn><a href="#haftung-auftraege" data-astro-cid-ecugnumn>7. Haftung bei Aufträgen</a></li><li data-astro-cid-ecugnumn><a href="#wartung" data-astro-cid-ecugnumn>8. Wartung und Vertragsende</a></li><li data-astro-cid-ecugnumn><a href="#apps" data-astro-cid-ecugnumn>9. Nutzung unserer Apps</a></li><li data-astro-cid-ecugnumn><a href="#konto" data-astro-cid-ecugnumn>10. Dein Konto</a></li><li data-astro-cid-ecugnumn><a href="#regeln" data-astro-cid-ecugnumn>11. Was nicht erlaubt ist</a></li><li data-astro-cid-ecugnumn><a href="#inhalte" data-astro-cid-ecugnumn>12. Deine Inhalte</a></li><li data-astro-cid-ecugnumn><a href="#kaeufe" data-astro-cid-ecugnumn>13. Käufe und Abos</a></li><li data-astro-cid-ecugnumn><a href="#haftung-apps" data-astro-cid-ecugnumn>14. Haftung bei Apps</a></li><li data-astro-cid-ecugnumn><a href="#aenderungen" data-astro-cid-ecugnumn>15. Änderungen dieser Bedingungen</a></li><li data-astro-cid-ecugnumn><a href="#recht" data-astro-cid-ecugnumn>16. Recht und Gerichtsstand</a></li></ul></details><div class="text" data-astro-cid-ecugnumn><div data-astro-cid-ecugnumn><section id="geltung" data-astro-cid-ecugnumn><h2 data-astro-cid-ecugnumn>1. Geltung</h2><p data-astro-cid-ecugnumn>Diese Bedingungen gelten zwischen dir und der Connexa GmbH, Wilerstrasse 82, 8370 Sirnach. Mit deinem Auftrag oder mit der Nutzung unserer Apps und dieser Website nimmst du sie an.</p><p data-astro-cid-ecugnumn>Hat eine App eigene Nutzungsbedingungen, gehen diese vor, zum Beispiel bei <a href="/fakecheck/agb/">FakeCheck</a> und <a href="https://allmindai-bc8e4.web.app/terms">AllMind AI</a>.</p></section><section id="offerte" data-astro-cid-ecugnumn><h2 data-astro-cid-ecugnumn>2. Offerte und Preise</h2><p data-astro-cid-ecugnumn>Umfang, Zeitplan und Preis legen wir für jedes Projekt in einer Offerte fest. Eine Offerte ist 30 Tage gültig, wenn nichts anderes darin steht.</p><p data-astro-cid-ecugnumn>Preise verstehen sich in Schweizer Franken, zuzüglich allfälliger Mehrwertsteuer. Wünschst du später mehr, offerieren wir das separat.</p></section><section id="zahlung" data-astro-cid-ecugnumn><h2 data-astro-cid-ecugnumn>3. Zahlung</h2><p data-astro-cid-ecugnumn>30 Prozent zahlst du beim Projektstart, 70 Prozent bei der Ablieferung. Rechnungen sind innert 14 Tagen nach Rechnungsdatum fällig. Bei Verzug können wir Verzugszins nach OR Art. 104 verlangen.</p></section><section id="garantie" data-astro-cid-ecugnumn><h2 data-astro-cid-ecugnumn>4. Garantie und Nachbesserung</h2><p data-astro-cid-ecugnumn>Was wir offerieren, das liefern wir auch. Zu Beginn legen wir gemeinsam fest, was «fertig» heisst. Entspricht das Ergebnis nicht dieser Vereinbarung, bessern wir kostenlos nach, bis es stimmt. Erreichen wir den vereinbarten Stand trotz Nachbesserung nicht, bekommst du dein Geld zurück.</p><p data-astro-cid-ecugnumn>Kleine Änderungen an Texten und Bildern sind in den ersten 30 Tagen nach dem Start kostenlos.</p></section><section id="mitwirkung" data-astro-cid-ecugnumn><h2 data-astro-cid-ecugnumn>5. Was wir von dir brauchen</h2><p data-astro-cid-ecugnumn>Damit wir den Zeitplan einhalten können, stellst du uns rechtzeitig bereit:</p><ul data-astro-cid-ecugnumn><li data-astro-cid-ecugnumn>alle Inhalte, zum Beispiel Texte, Bilder, Logos und Vorgaben zu deiner Marke</li><li data-astro-cid-ecugnumn>Zugang zu bestehenden Konten bei Hosting, App-Stores und Domain-Anbietern</li><li data-astro-cid-ecugnumn>verbindliche Freigaben innert der vereinbarten Fristen</li></ul><p data-astro-cid-ecugnumn>Fehlt etwas davon, verschiebt sich der Zeitplan entsprechend.</p></section><section id="rechte" data-astro-cid-ecugnumn><h2 data-astro-cid-ecugnumn>6. Rechte am Ergebnis</h2><p data-astro-cid-ecugnumn>Mit der vollständigen Bezahlung gehen die Rechte am Endprodukt auf dich über, die du für die vereinbarte Nutzung brauchst. Allgemeine Bibliotheken, Frameworks und wiederverwendbarer Grundcode bleiben bei uns oder bei den jeweiligen Lizenzgebern.</p><p data-astro-cid-ecugnumn>Wir dürfen das fertige Projekt als Referenz nennen, solange du nicht ausdrücklich widersprichst.</p></section><section id="haftung-auftraege" data-astro-cid-ecugnumn><h2 data-astro-cid-ecugnumn>7. Haftung bei Aufträgen</h2><p data-astro-cid-ecugnumn>Wir arbeiten sorgfältig und nach aktuellem Stand der Technik. Ausgeschlossen ist unsere Haftung für:</p><ul data-astro-cid-ecugnumn><li data-astro-cid-ecugnumn>mittelbare Schäden, entgangenen Gewinn und Datenverlust, ausser bei grobem Verschulden oder Vorsatz</li><li data-astro-cid-ecugnumn>die ununterbrochene Verfügbarkeit von Diensten, die andere betreiben</li><li data-astro-cid-ecugnumn>Schäden durch Änderungen, die du nach der Übergabe selbst vornimmst</li></ul><p data-astro-cid-ecugnumn>Die gesetzliche Haftung für Personenschäden und bei Vorsatz bleibt bestehen.</p></section><section id="wartung" data-astro-cid-ecugnumn><h2 data-astro-cid-ecugnumn>8. Wartung und Vertragsende</h2><p data-astro-cid-ecugnumn>Ein Projektvertrag endet mit der vereinbarten Abnahme. Für laufende Updates und Erweiterungen bieten wir Wartungsverträge an. Sie sind mit einer Frist von 30 Tagen auf das Ende eines Monats kündbar. Bei wiederholtem Zahlungsverzug können wir sie fristlos beenden.</p></section><section id="apps" data-astro-cid-ecugnumn><h2 data-astro-cid-ecugnumn>9. Nutzung unserer Apps</h2><p data-astro-cid-ecugnumn>Du darfst unsere Apps persönlich nutzen. Dieses Recht ist nicht exklusiv und nicht übertragbar. Alle übrigen Rechte an Apps, Gestaltung und Inhalten bleiben bei der Connexa GmbH oder ihren Lizenzgebern. Zusätzlich gelten die Bedingungen des Stores, aus dem du die App geladen hast.</p><p data-astro-cid-ecugnumn>Wir entwickeln unsere Apps weiter. Dabei können Funktionen dazukommen, sich ändern oder wegfallen.</p></section><section id="konto" data-astro-cid-ecugnumn><h2 data-astro-cid-ecugnumn>10. Dein Konto</h2><p data-astro-cid-ecugnumn>Braucht eine App ein Konto, gehört es dir persönlich. Halte deine Zugangsdaten geheim und gib das Konto nicht weiter. Vermutest du, dass jemand anderes darauf zugreift, melde es sofort an <a href="mailto:security@connexa-gmbh.ch">security@connexa-gmbh.ch</a>.</p><p data-astro-cid-ecugnumn>Du kannst dein Konto jederzeit in der App oder per E-Mail löschen. Bei schweren Verstössen gegen diese Bedingungen können wir ein Konto sperren oder löschen. Was mit deinen Daten geschieht, steht in der <a href="/datenschutz/">Datenschutzerklärung</a>.</p></section><section id="regeln" data-astro-cid-ecugnumn><h2 data-astro-cid-ecugnumn>11. Was nicht erlaubt ist</h2><p data-astro-cid-ecugnumn>Du nutzt unsere Apps nicht, um</p><ul data-astro-cid-ecugnumn><li data-astro-cid-ecugnumn>illegale, beleidigende, diskriminierende oder schädliche Inhalte zu verbreiten</li><li data-astro-cid-ecugnumn>andere zu belästigen, zu bedrohen oder zu betrügen</li><li data-astro-cid-ecugnumn>Spam oder Schadsoftware zu verschicken</li><li data-astro-cid-ecugnumn>Sicherheitsmassnahmen zu umgehen oder Daten automatisiert auszulesen</li><li data-astro-cid-ecugnumn>Rechte anderer zu verletzen, zum Beispiel Urheber- oder Persönlichkeitsrechte</li></ul><p data-astro-cid-ecugnumn>Für Apps, in denen du anderen begegnest, gelten zudem die <a href="/community/">Community-Regeln</a> und die Regeln zum <a href="/kinderschutz/">Kinderschutz</a>.</p></section><section id="inhalte" data-astro-cid-ecugnumn><h2 data-astro-cid-ecugnumn>12. Deine Inhalte</h2><p data-astro-cid-ecugnumn>Was du in unseren Apps erstellst, gehört dir. Du erlaubst uns, es so weit zu speichern und zu verarbeiten, wie es die App für ihre Funktion braucht.</p></section><section id="kaeufe" data-astro-cid-ecugnumn><h2 data-astro-cid-ecugnumn>13. Käufe und Abos</h2><p data-astro-cid-ecugnumn>Den Preis siehst du vor jedem Kauf im Store oder in der App. Bezahlt wird über dein Konto bei Apple oder Google.</p><p data-astro-cid-ecugnumn>Abos verlängern sich automatisch, wenn du sie nicht mindestens 24 Stunden vor Ablauf in deinem Store-Konto kündigst. Nach der Kündigung nutzt du das Abo bis zum Ende der bezahlten Zeit. Über Rückerstattungen entscheidet der Store. Wie du kündigst, steht unter <a href="/support/#abo">Support</a>.</p></section><section id="haftung-apps" data-astro-cid-ecugnumn><h2 data-astro-cid-ecugnumn>14. Haftung bei Apps</h2><p data-astro-cid-ecugnumn>Wir betreiben unsere Apps sorgfältig, garantieren aber keinen ununterbrochenen Betrieb. Für Schäden durch Ausfälle oder Datenverlust haften wir nur bei grobem Verschulden oder Vorsatz. Für Inhalte, die andere Nutzerinnen und Nutzer erstellen, haften wir nicht.</p><p data-astro-cid-ecugnumn>Antworten von KI-Modellen und geschätzte Messwerte können falsch sein. Prüfe Wichtiges nach, bevor du dich darauf verlässt.</p><p data-astro-cid-ecugnumn>Die gesetzliche Haftung für Personenschäden und bei Vorsatz bleibt bestehen.</p></section><section id="aenderungen" data-astro-cid-ecugnumn><h2 data-astro-cid-ecugnumn>15. Änderungen dieser Bedingungen</h2><p data-astro-cid-ecugnumn>Wesentliche Änderungen kündigen wir mindestens 30 Tage vorher per E-Mail oder in der App an. Für laufende Projekte gelten die Bedingungen, die bei Vertragsschluss galten.</p></section><section id="recht" data-astro-cid-ecugnumn><h2 data-astro-cid-ecugnumn>16. Recht und Gerichtsstand</h2><p data-astro-cid-ecugnumn>Es gilt Schweizer Recht. Gerichtsstand ist Sirnach im Kanton Thurgau. Zwingende Gerichtsstände für Konsumentinnen und Konsumenten bleiben vorbehalten. Wohnst du in der EU, gelten zusätzlich die zwingenden Schutzvorschriften deines Landes.</p><p data-astro-cid-ecugnumn>Fragen beantworten wir unter <a href="mailto:info@connexa-gmbh.ch">info@connexa-gmbh.ch</a>.</p></section></div></div></div></main><footer class="footer wrap"><div class="cols"><div class="mark"><svg viewBox="0 0 624 792" fill="currentColor" aria-hidden="true"><circle cx="227" cy="60" r="27"></circle><circle cx="312" cy="43" r="27"></circle><circle cx="397.5" cy="60" r="27"></circle><path d="M252.5 130 16 639 67 707zM312 130 272 776H352zM371.5 130 608 639 557 707z"></path></svg><address>Connexa GmbH<br>Wilerstrasse 82<br>8370 Sirnach<br>Schweiz<br><a href="mailto:info@connexa-gmbh.ch">info@connexa-gmbh.ch</a></address></div><nav class="apps" aria-labelledby="f-apps"><h2 id="f-apps"><a href="/apps/">Apps</a></h2><ul class="two"><li><a href="/apps/heartdistance/">HeartDistance</a></li><li><a href="/apps/krypta/">Krypta</a></li><li><a href="/apps/nomask/">NoMask</a></li><li><a href="/apps/hideout/">Hideout</a></li><li><a href="/apps/sparecam/">SpareCam</a></li><li><a href="/apps/autocam/">Autocam</a></li><li><a href="/apps/fakecheck/">FakeCheck</a></li><li><a href="/apps/allmind/">AllMind AI</a></li><li><a href="/apps/collective-ai/">Collective AI</a></li><li><a href="/apps/quiet/">Quiet</a></li><li><a href="/apps/thinknode/">ThinkNode</a></li><li><a href="/apps/levelup-english/">LevelUp English B2</a></li><li><a href="/apps/bluelocation/">BlueLocation</a></li><li><a href="/apps/notruths-justdares/">NoTruths JustDares</a></li><li><a href="/apps/bluetooth-finder/">Bluetooth Finder</a></li></ul></nav><nav aria-labelledby="f-firm"><h2 id="f-firm">Firma</h2><ul><li><a href="/leistungen/">Leistungen</a></li><li><a href="/ueber-uns/">Über uns</a></li><li><a href="/support/">Support</a></li><li><a href="/kontakt/">Kontakt</a></li></ul></nav><nav aria-labelledby="f-legal"><h2 id="f-legal">Rechtliches</h2><ul><li><a href="/impressum/">Impressum</a></li><li><a href="/datenschutz/">Datenschutz</a></li><li><a href="/agb/">AGB</a></li><li><a href="/cookies/">Cookies</a></li><li><a href="/kinderschutz/">Kinderschutz</a></li><li><a href="/community/">Community-Regeln</a></li><li><a href="/barrierefreiheit/">Barrierefreiheit</a></li><li><a href="/datenanfrage/">Datenanfrage</a></li></ul></nav></div><p class="end">© 2026 Connexa GmbH</p></footer><script type="module" src="/_a/Base.astro_astro_type_script_index_0_lang.iYBMVvas.js"></script><script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.*"}}]},"eagerness":"moderate"}]}</script></body></html>

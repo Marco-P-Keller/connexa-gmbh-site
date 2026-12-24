@@ -1,71 +1,30 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Coming Soon</title>
-    <style>
-        body {
-            margin: 0;
-            padding: 0;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            height: 100vh;
-            background: linear-gradient(135deg, #1e90ff, #ff7f50);
-            color: #fff;
-            font-family: Arial, sans-serif;
-            text-align: center;
-        }
+<!DOCTYPE html><html lang="de-CH" style="background:#fff"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><script>
+      /* Bewegung nur, wenn sie erwünscht ist und der Browser sie beherrscht. Meldet sich motion.ts nicht, bleibt die ruhige Fassung. */
+      (function (d) {
+        if (!matchMedia('(prefers-reduced-motion: no-preference)').matches || !window.CSS || !CSS.supports('height', '100lvh') || !CSS.supports('overflow', 'clip')) return;
+        d.classList.add('motion');
+        addEventListener('load', function () { setTimeout(function () { d.dataset.motion || d.classList.remove('motion'); }, 2500); });
 
-        h1 {
-            font-size: 3em;
-            animation: fadeIn 2s ease-in-out infinite alternate;
-        }
-
-        #countdown {
-            font-size: 2em;
-            margin-top: 20px;
-        }
-
-        @keyframes fadeIn {
-            from {
-                opacity: 0.5;
-            }
-            to {
-                opacity: 1;
-            }
-        }
-    </style>
-</head>
-<body>
-    <div>
-        <h1>Coming Soon</h1>
-        <div id="countdown"></div>
-    </div>
-
-    <script>
-        const targetDate = new Date("2025-03-06T00:00:00");
-
-        function updateCountdown() {
-            const now = new Date();
-            const timeDifference = targetDate - now;
-
-            if (timeDifference > 0) {
-                const days = Math.floor(timeDifference / (1000 * 60 * 60 * 24));
-                const hours = Math.floor((timeDifference % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
-                const minutes = Math.floor((timeDifference % (1000 * 60 * 60)) / (1000 * 60));
-                const seconds = Math.floor((timeDifference % (1000 * 60)) / 1000);
-
-                document.getElementById("countdown").innerHTML =
-                    `${days}d ${hours}h ${minutes}m ${seconds}s`;
-            } else {
-                document.getElementById("countdown").innerHTML = "We are live!";
-            }
-        }
-
-        updateCountdown();
-        setInterval(updateCountdown, 1000);
-    </script>
-</body>
-</html>
+        /* Seitenwechsel zu einer App: Ihr Symbol fliegt mit und wird auf der neuen Seite zur Lampe (Regeln in global.css). */
+        var lamp;
+        var name = function (icon, change) {
+          icon.style.viewTransitionName = 'lamp';
+          var done = function () { icon.style.viewTransitionName = ''; };
+          change.finished.then(done, done);
+        };
+        addEventListener('click', function (e) {
+          var a = e.target.closest('a[href^="/apps/"]');
+          lamp = a && (a.querySelector('.icon') || (a.closest('[data-vt]') || a).querySelector('.icon'));
+        }, true);
+        addEventListener('pageswap', function (e) { if (e.viewTransition && lamp) name(lamp, e.viewTransition); });
+        addEventListener('pagereveal', function (e) {
+          var icon = e.viewTransition && document.querySelector('.show .scene .icon');
+          var r = icon && icon.getBoundingClientRect();
+          if (!r || r.bottom < 0) return;
+          d.dataset.via = 'lamp';
+          d.style.setProperty('--vx', r.left + r.width / 2 + 'px');
+          d.style.setProperty('--vy', r.top + r.height / 2 + 'px');
+          name(icon, e.viewTransition);
+        });
+      })(document.documentElement);
+    </script><title>Unsere Apps | Connexa GmbH</title><meta name="description" content="Alle fünfzehn Apps von Connexa: Foto-Widget für Fernbeziehungen, Messenger ohne Telefonnummer, KI-Bilder erkennen, Fototresor, Selbstauslöser und mehr."><link rel="canonical" href="https://connexa-gmbh.ch/apps/"><link rel="preload" href="/_a/jost-latin.BzT6BTit.woff2" as="font" type="font/woff2" crossorigin><link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" href="/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#fff"><meta property="og:type" content="website"><meta property="og:site_name" content="Connexa GmbH"><meta property="og:locale" content="de_CH"><meta property="og:title" content="Unsere Apps | Connexa GmbH"><meta property="og:description" content="Alle fünfzehn Apps von Connexa: Foto-Widget für Fernbeziehungen, Messenger ohne Telefonnummer, KI-Bilder erkennen, Fototresor, Selbstauslöser und mehr."><meta property="og:url" content="https://connexa-gmbh.ch/apps/"><meta property="og:image" content="https://connexa-gmbh.ch/og/apps.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"ItemList","name":"Apps der Connexa GmbH","numberOfItems":15,"itemListElement":[{"@type":"ListItem","position":1,"name":"HeartDistance","url":"https://connexa-gmbh.ch/apps/heartdistance/"},{"@type":"ListItem","position":2,"name":"Krypta","url":"https://connexa-gmbh.ch/apps/krypta/"},{"@type":"ListItem","position":3,"name":"NoMask","url":"https://connexa-gmbh.ch/apps/nomask/"},{"@type":"ListItem","position":4,"name":"Hideout","url":"https://connexa-gmbh.ch/apps/hideout/"},{"@type":"ListItem","position":5,"name":"SpareCam","url":"https://connexa-gmbh.ch/apps/sparecam/"},{"@type":"ListItem","position":6,"name":"Autocam","url":"https://connexa-gmbh.ch/apps/autocam/"},{"@type":"ListItem","position":7,"name":"FakeCheck","url":"https://connexa-gmbh.ch/apps/fakecheck/"},{"@type":"ListItem","position":8,"name":"AllMind AI","url":"https://connexa-gmbh.ch/apps/allmind/"},{"@type":"ListItem","position":9,"name":"Collective AI","url":"https://connexa-gmbh.ch/apps/collective-ai/"},{"@type":"ListItem","position":10,"name":"Quiet","url":"https://connexa-gmbh.ch/apps/quiet/"},{"@type":"ListItem","position":11,"name":"ThinkNode","url":"https://connexa-gmbh.ch/apps/thinknode/"},{"@type":"ListItem","position":12,"name":"LevelUp English B2","url":"https://connexa-gmbh.ch/apps/levelup-english/"},{"@type":"ListItem","position":13,"name":"BlueLocation","url":"https://connexa-gmbh.ch/apps/bluelocation/"},{"@type":"ListItem","position":14,"name":"NoTruths JustDares","url":"https://connexa-gmbh.ch/apps/notruths-justdares/"},{"@type":"ListItem","position":15,"name":"Bluetooth Finder","url":"https://connexa-gmbh.ch/apps/bluetooth-finder/"}]}]}</script><link rel="stylesheet" href="/_a/Base.BExHLQ3l.css"><link rel="stylesheet" href="/_a/index.C6iDXx4b.css"></head><body><a class="skip" href="#inhalt">Zum Inhalt</a><div><header class="header wrap"><a class="brand" href="/" aria-label="Connexa, zur Startseite"><svg viewBox="0 0 624 792" fill="currentColor" aria-hidden="true"><circle cx="227" cy="60" r="27"></circle><circle cx="312" cy="43" r="27"></circle><circle cx="397.5" cy="60" r="27"></circle><path d="M252.5 130 16 639 67 707zM312 130 272 776H352zM371.5 130 608 639 557 707z"></path></svg>Connexa</a><button class="menu-btn" type="button" popovertarget="nav">Menü</button><nav class="nav" id="nav" popover aria-label="Hauptnavigation"><button class="menu-btn close" type="button" popovertarget="nav" popovertargetaction="hide">Schliessen</button><ul><li><a href="/apps/" aria-current="page">Apps</a></li><li><a href="/leistungen/">Leistungen</a></li><li><a href="/ueber-uns/">Über uns</a></li><li><a href="/support/">Support</a></li><li><a href="/kontakt/">Kontakt</a></li></ul></nav></header></div><main id="inhalt" tabindex="-1"><section class="top wrap" data-astro-cid-smlorb4z><h1 data-astro-cid-smlorb4z>Unsere Apps</h1><p class="lead" data-astro-cid-smlorb4z>Fünfzehn Apps, alle im App Store. Tippe auf eine, um zu sehen, was sie kann und was sie kostet.</p></section><div class="wall all" data-astro-cid-smlorb4z><a class="tile" href="/apps/heartdistance/" style="--field:#f2927a" data-lamp><svg viewBox="0 0 480 440" preserveAspectRatio="none" aria-hidden="true"><path d="M240 96L0 440H480z"></path></svg><img src="/_a/heartdistance.BCUc8D23_27zpkz.webp" srcset="/_a/heartdistance.BCUc8D23_27zpkz.webp 1x, /_a/heartdistance.BCUc8D23_1dhuAN.webp 2x, /_a/heartdistance.BCUc8D23_Z1GobP1.webp 3x" alt loading="eager" decoding="sync" width="104" height="104" class="icon"><span class="label"><b>HeartDistance</b><span>Foto-Widget für Fernbeziehungen</span></span></a><a class="tile" href="/apps/krypta/" style="--field:#b9fb92" data-lamp><svg viewBox="0 0 480 440" preserveAspectRatio="none" aria-hidden="true"><path d="M240 96L0 440H480z"></path></svg><img src="/_a/krypta.D_XyuLas_27lLQ8.webp" srcset="/_a/krypta.D_XyuLas_27lLQ8.webp 1x, /_a/krypta.D_XyuLas_Z1Tm7B1.webp 2x, /_a/krypta.D_XyuLas_Z1h7BTq.webp 3x" alt loading="eager" decoding="sync" width="104" height="104" class="icon"><span class="label"><b>Krypta</b><span>Messenger ohne Telefonnummer</span></span></a><a class="tile" href="/apps/nomask/" style="--field:#f28c1e" data-lamp><svg viewBox="0 0 480 440" preserveAspectRatio="none" aria-hidden="true"><path d="M240 96L0 440H480z"></path></svg><img src="/_a/nomask.CrzM0uBD_11Q2q9.webp" srcset="/_a/nomask.CrzM0uBD_11Q2q9.webp 1x, /_a/nomask.CrzM0uBD_25kgLV.webp 2x, /_a/nomask.CrzM0uBD_Z2mCmkp.webp 3x" alt loading="eager" decoding="sync" width="104" height="104" class="icon"><span class="label"><b>NoMask</b><span>Beiträge aus deiner Nähe</span></span></a><a class="tile" href="/apps/hideout/" style="--field:#5546d6" data-lamp><svg viewBox="0 0 480 440" preserveAspectRatio="none" aria-hidden="true"><path d="M240 96L0 440H480z"></path></svg><img src="/_a/hideout.CFySbqKY_2mo5LJ.webp" srcset="/_a/hideout.CFySbqKY_2mo5LJ.webp 1x, /_a/hideout.CFySbqKY_Z1AU3dA.webp 2x, /_a/hideout.CFySbqKY_J3nSW.webp 3x" alt loading="lazy" decoding="async" width="104" height="104" class="icon"><span class="label"><b>Hideout</b><span>Tresor für Fotos und Videos</span></span></a><a class="tile" href="/apps/sparecam/" style="--field:#123a2c" data-lamp><svg viewBox="0 0 480 440" preserveAspectRatio="none" aria-hidden="true"><path d="M240 96L0 440H480z"></path></svg><img src="/_a/sparecam.BDkfo1fy_20oMBW.webp" srcset="/_a/sparecam.BDkfo1fy_20oMBW.webp 1x, /_a/sparecam.BDkfo1fy_ZejJeX.webp 2x, /_a/sparecam.BDkfo1fy_ZAGGVe.webp 3x" alt loading="lazy" decoding="async" width="104" height="104" class="icon"><span class="label"><b>SpareCam</b><span>Altes iPhone als Kamera</span></span></a><a class="tile" href="/apps/autocam/" style="--field:#ffd51f" data-lamp><svg viewBox="0 0 480 440" preserveAspectRatio="none" aria-hidden="true"><path d="M240 96L0 440H480z"></path></svg><img src="/_a/autocam.C3fZv-5D_1Rz8BT.webp" srcset="/_a/autocam.C3fZv-5D_1Rz8BT.webp 1x, /_a/autocam.C3fZv-5D_Z25J0nq.webp 2x, /_a/autocam.C3fZv-5D_feqJ7.webp 3x" alt loading="lazy" decoding="async" width="104" height="104" class="icon"><span class="label"><b>Autocam</b><span>Selbstauslöser ohne Hände</span></span></a><a class="tile" href="/apps/fakecheck/" style="--field:#000" data-lamp><svg viewBox="0 0 480 440" preserveAspectRatio="none" aria-hidden="true"><path d="M240 96L0 440H480z"></path></svg><img src="/_a/fakecheck.UWORBoFV_Z1AHuxn.webp" srcset="/_a/fakecheck.UWORBoFV_Z1AHuxn.webp 1x, /_a/fakecheck.UWORBoFV_Z12kBjV.webp 2x, /_a/fakecheck.UWORBoFV_10MgzM.webp 3x" alt loading="lazy" decoding="async" width="104" height="104" class="icon"><span class="label"><b>FakeCheck</b><span>Erkennt KI-Bilder</span></span></a><a class="tile" href="/apps/allmind/" style="--field:#0e7087" data-lamp><svg viewBox="0 0 480 440" preserveAspectRatio="none" aria-hidden="true"><path d="M240 96L0 440H480z"></path></svg><img src="/_a/allmind.DRI3XYUM_Z2aYOlE.webp" srcset="/_a/allmind.DRI3XYUM_Z2aYOlE.webp 1x, /_a/allmind.DRI3XYUM_Z146Ox3.webp 2x, /_a/allmind.DRI3XYUM_1gQBzu.webp 3x" alt loading="lazy" decoding="async" width="104" height="104" class="icon"><span class="label"><b>AllMind AI</b><span>Über 30 KI-Modelle</span></span></a><a class="tile" href="/apps/collective-ai/" style="--field:#7cc7f2" data-lamp><svg viewBox="0 0 480 440" preserveAspectRatio="none" aria-hidden="true"><path d="M240 96L0 440H480z"></path></svg><img src="/_a/collective-ai.BJSk5HE2_1u2wla.webp" srcset="/_a/collective-ai.BJSk5HE2_1u2wla.webp 1x, /_a/collective-ai.BJSk5HE2_zJBBo.webp 2x, /_a/collective-ai.BJSk5HE2_Z2jV4Oq.webp 3x" alt loading="lazy" decoding="async" width="104" height="104" class="icon"><span class="label"><b>Collective AI</b><span>Ein Rat aus KI-Modellen</span></span></a><a class="tile" href="/apps/quiet/" style="--field:#d9cdb4" data-lamp><svg viewBox="0 0 480 440" preserveAspectRatio="none" aria-hidden="true"><path d="M240 96L0 440H480z"></path></svg><img src="/_a/quiet.BJpGLkoD_Z23FwNP.webp" srcset="/_a/quiet.BJpGLkoD_Z23FwNP.webp 1x, /_a/quiet.BJpGLkoD_WKGtJ.webp 2x, /_a/quiet.BJpGLkoD_3yzjB.webp 3x" alt loading="lazy" decoding="async" width="104" height="104" class="icon"><span class="label"><b>Quiet</b><span>Instagram ohne Reels</span></span></a><a class="tile" href="/apps/thinknode/" style="--field:#8480fa" data-lamp><svg viewBox="0 0 480 440" preserveAspectRatio="none" aria-hidden="true"><path d="M240 96L0 440H480z"></path></svg><img src="/_a/thinknode.CpOx6WTK_15tXMH.webp" srcset="/_a/thinknode.CpOx6WTK_15tXMH.webp 1x, /_a/thinknode.CpOx6WTK_1DQR19.webp 2x, /_a/thinknode.CpOx6WTK_Z1ncnS4.webp 3x" alt loading="lazy" decoding="async" width="104" height="104" class="icon"><span class="label"><b>ThinkNode</b><span>Mindmaps ohne Rand</span></span></a><a class="tile" href="/apps/levelup-english/" style="--field:#04235c" data-lamp><svg viewBox="0 0 480 440" preserveAspectRatio="none" aria-hidden="true"><path d="M240 96L0 440H480z"></path></svg><img src="/_a/levelup-english.BYpkadjX_HE278.webp" srcset="/_a/levelup-english.BYpkadjX_HE278.webp 1x, /_a/levelup-english.BYpkadjX_Z1O05AK.webp 2x, /_a/levelup-english.BYpkadjX_Z1Nxy8J.webp 3x" alt loading="lazy" decoding="async" width="104" height="104" class="icon"><span class="label"><b>LevelUp English B2</b><span>Vorbereitung auf B2</span></span></a><a class="tile" href="/apps/bluelocation/" style="--field:#0b5fe0" data-lamp><svg viewBox="0 0 480 440" preserveAspectRatio="none" aria-hidden="true"><path d="M240 96L0 440H480z"></path></svg><img src="/_a/bluelocation.gy7A2_Os_Z1EEDyp.webp" srcset="/_a/bluelocation.gy7A2_Os_Z1EEDyp.webp 1x, /_a/bluelocation.gy7A2_Os_Z1OcwUs.webp 2x, /_a/bluelocation.gy7A2_Os_Zdggfv.webp 3x" alt loading="lazy" decoding="async" width="104" height="104" class="icon"><span class="label"><b>BlueLocation</b><span>Findet Bluetooth-Geräte</span></span></a><a class="tile" href="/apps/notruths-justdares/" style="--field:#d90f5c" data-lamp><svg viewBox="0 0 480 440" preserveAspectRatio="none" aria-hidden="true"><path d="M240 96L0 440H480z"></path></svg><img src="/_a/notruths-justdares.CTYmo5K8_ZRHGO8.webp" srcset="/_a/notruths-justdares.CTYmo5K8_ZRHGO8.webp 1x, /_a/notruths-justdares.CTYmo5K8_1UX2OM.webp 2x, /_a/notruths-justdares.CTYmo5K8_ZNAuRA.webp 3x" alt loading="lazy" decoding="async" width="104" height="104" class="icon"><span class="label"><b>NoTruths JustDares</b><span>Mutproben für Gruppen</span></span></a><a class="tile" href="/apps/bluetooth-finder/" style="--field:#bbddff" data-lamp><svg viewBox="0 0 480 440" preserveAspectRatio="none" aria-hidden="true"><path d="M240 96L0 440H480z"></path></svg><img src="/_a/bluetooth-finder.IzzbDnf9_SMQP3.webp" srcset="/_a/bluetooth-finder.IzzbDnf9_SMQP3.webp 1x, /_a/bluetooth-finder.IzzbDnf9_2vNOhn.webp 2x, /_a/bluetooth-finder.IzzbDnf9_U0ArV.webp 3x" alt loading="lazy" decoding="async" width="104" height="104" class="icon"><span class="label"><b>Bluetooth Finder</b><span>Radar für Kopfhörer</span></span></a></div></main><footer class="footer wrap"><div class="cols"><div class="mark"><svg viewBox="0 0 624 792" fill="currentColor" aria-hidden="true"><circle cx="227" cy="60" r="27"></circle><circle cx="312" cy="43" r="27"></circle><circle cx="397.5" cy="60" r="27"></circle><path d="M252.5 130 16 639 67 707zM312 130 272 776H352zM371.5 130 608 639 557 707z"></path></svg><address>Connexa GmbH<br>Wilerstrasse 82<br>8370 Sirnach<br>Schweiz<br><a href="mailto:info@connexa-gmbh.ch">info@connexa-gmbh.ch</a></address></div><nav class="apps" aria-labelledby="f-apps"><h2 id="f-apps"><a href="/apps/">Apps</a></h2><ul class="two"><li><a href="/apps/heartdistance/">HeartDistance</a></li><li><a href="/apps/krypta/">Krypta</a></li><li><a href="/apps/nomask/">NoMask</a></li><li><a href="/apps/hideout/">Hideout</a></li><li><a href="/apps/sparecam/">SpareCam</a></li><li><a href="/apps/autocam/">Autocam</a></li><li><a href="/apps/fakecheck/">FakeCheck</a></li><li><a href="/apps/allmind/">AllMind AI</a></li><li><a href="/apps/collective-ai/">Collective AI</a></li><li><a href="/apps/quiet/">Quiet</a></li><li><a href="/apps/thinknode/">ThinkNode</a></li><li><a href="/apps/levelup-english/">LevelUp English B2</a></li><li><a href="/apps/bluelocation/">BlueLocation</a></li><li><a href="/apps/notruths-justdares/">NoTruths JustDares</a></li><li><a href="/apps/bluetooth-finder/">Bluetooth Finder</a></li></ul></nav><nav aria-labelledby="f-firm"><h2 id="f-firm">Firma</h2><ul><li><a href="/leistungen/">Leistungen</a></li><li><a href="/ueber-uns/">Über uns</a></li><li><a href="/support/">Support</a></li><li><a href="/kontakt/">Kontakt</a></li></ul></nav><nav aria-labelledby="f-legal"><h2 id="f-legal">Rechtliches</h2><ul><li><a href="/impressum/">Impressum</a></li><li><a href="/datenschutz/">Datenschutz</a></li><li><a href="/agb/">AGB</a></li><li><a href="/cookies/">Cookies</a></li><li><a href="/kinderschutz/">Kinderschutz</a></li><li><a href="/community/">Community-Regeln</a></li><li><a href="/barrierefreiheit/">Barrierefreiheit</a></li><li><a href="/datenanfrage/">Datenanfrage</a></li></ul></nav></div><p class="end">© 2026 Connexa GmbH</p></footer><script type="module" src="/_a/Base.astro_astro_type_script_index_0_lang.iYBMVvas.js"></script><script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.*"}}]},"eagerness":"moderate"}]}</script></body></html>

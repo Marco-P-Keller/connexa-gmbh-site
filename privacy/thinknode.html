@@ -1,105 +1,30 @@
-<!DOCTYPE html>
-<html lang="de" class="js">
-<head>
-  <meta charset="UTF-8"/>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <meta name="theme-color" content="#05060A"/>
-  <title>Datenschutz ThinkNode — Connexa GmbH</title>
-  <meta name="description" content="Datenschutzerklärung für ThinkNode, die Mindmap-App für iPhone und iPad. Privacy policy for ThinkNode."/>
-  <link rel="icon" href="../LogoV1.jpg" type="image/jpeg"/>
-  <link rel="stylesheet" href="../styles.css"/>
-  <link rel="preconnect" href="https://fonts.googleapis.com"/>
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet"/>
-  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
-  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
-  <script defer src="https://cdn.jsdelivr.net/npm/lenis@1.0.42/dist/lenis.min.js"></script>
-</head>
-<body>
+<!DOCTYPE html><html lang="de-CH" style="background:#fff"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><script>
+      /* Bewegung nur, wenn sie erwünscht ist und der Browser sie beherrscht. Meldet sich motion.ts nicht, bleibt die ruhige Fassung. */
+      (function (d) {
+        if (!matchMedia('(prefers-reduced-motion: no-preference)').matches || !window.CSS || !CSS.supports('height', '100lvh') || !CSS.supports('overflow', 'clip')) return;
+        d.classList.add('motion');
+        addEventListener('load', function () { setTimeout(function () { d.dataset.motion || d.classList.remove('motion'); }, 2500); });
 
-<a href="#main" class="skip-link">Skip to content</a>
-<div class="reading-progress" aria-hidden="true"></div>
-
-<main id="main">
-
-<section class="page-hero">
-  <div class="page-hero__inner u-reveal">
-    <span class="eyebrow">Rechtliches</span>
-    <h1>Datenschutz <span class="serif">ThinkNode.</span></h1>
-    <p>Datenschutzerklärung für die App ThinkNode. English version below.</p>
-  </div>
-</section>
-
-<section class="section section--light">
-  <div class="legal-layout u-reveal">
-    <aside class="legal-toc" aria-label="Inhaltsverzeichnis">
-      <div class="legal-toc__title">Inhalt</div>
-      <ul>
-        <li><a href="#verantwortlich">1. Verantwortliche Stelle</a></li>
-        <li><a href="#grundsatz">2. Grundsatz</a></li>
-        <li><a href="#maps">3. Maps, Notizen und Fotos</a></li>
-        <li><a href="#teilen">4. Gemeinsam arbeiten</a></li>
-        <li><a href="#ai">5. Apple Intelligence</a></li>
-        <li><a href="#kaeufe">6. Käufe</a></li>
-        <li><a href="#import">7. Import aus ThinkNode 1 (freiwillig)</a></li>
-        <li><a href="#loeschen">8. Löschen</a></li>
-        <li><a href="#rechte">9. Deine Rechte</a></li>
-        <li><a href="#version1">10. ThinkNode Version 1</a></li>
-        <li><a href="#english">English version</a></li>
-      </ul>
-    </aside>
-    <div class="legal-content">
-      <p class="legal-meta">Letzte Aktualisierung: Dezember 2026 · Connexa GmbH</p>
-    <h2 id="verantwortlich">1. Verantwortliche Stelle</h2>
-    <p><strong>Connexa GmbH</strong><br>Wilerstrasse 82, 8370 Sirnach, Schweiz<br>UID: CHE-196.465.062<br>E-Mail: <a href="mailto:privacy@connexa-gmbh.ch">privacy@connexa-gmbh.ch</a></p>
-    <h2 id="grundsatz">2. Grundsatz</h2>
-    <p>ThinkNode hat kein eigenes Konto und keinen eigenen Server. Die App enthält keine Werbung, keine Analyse und kein Tracking.</p>
-    <h2 id="maps">3. Maps, Notizen und Fotos</h2>
-    <p>Deine Inhalte liegen auf deinem Gerät und, falls iCloud aktiv ist, in deiner privaten iCloud-Datenbank bei Apple. Connexa hat darauf keinen Zugriff.</p>
-    <h2 id="teilen">4. Gemeinsam arbeiten</h2>
-    <p>Eine geteilte Map sehen nur die Personen, die du einlädst. Das Teilen läuft über Apples iCloud-Freigabe.</p>
-    <h2 id="ai">5. Apple Intelligence</h2>
-    <p>Vorschläge entstehen auf deinem Gerät. Deine Texte werden dafür nicht an uns oder Dritte gesendet.</p>
-    <h2 id="kaeufe">6. Käufe</h2>
-    <p>Käufe und Abos wickelt Apple ab. Wir erhalten keine Zahlungsdaten.</p>
-    <h2 id="import">7. Import aus ThinkNode 1 (freiwillig)</h2>
-    <p>Wer Version 1 mit einem E-Mail-Konto genutzt hat, kann sich einmalig beim alten Dienst (Google Firebase) anmelden und die eigenen Maps übernehmen. Dafür werden E-Mail-Adresse und Passwort verschlüsselt an Google übertragen. ThinkNode speichert das Passwort nicht. Das alte Konto und seine Maps lassen sich danach in der App löschen.</p>
-    <h2 id="loeschen">8. Löschen</h2>
-    <p>In der App unter Einstellungen mit „Alle Maps löschen“ oder in den iCloud-Einstellungen deines Geräts.</p>
-    <h2 id="rechte">9. Deine Rechte</h2>
-    <p>Du hast nach DSG und DSGVO das Recht auf Auskunft, Berichtigung, Löschung und Datenübertragbarkeit. Schreib uns dafür an <a href="mailto:privacy@connexa-gmbh.ch">privacy@connexa-gmbh.ch</a>.</p>
-    <h2 id="version1">10. ThinkNode Version 1</h2>
-    <p>Die Abschnitte 2 bis 8 gelten ab Version 2.0. Version 1 nutzt ein Konto mit Name und E-Mail-Adresse. Konto und Maps werden dort bei Google Firebase gespeichert und nur für die Funktionen der App verwendet. Eine Löschung ist über den Import in Version 2 oder per E-Mail an uns möglich.</p>
-    <div lang="en">
-    <h2 id="english">ThinkNode Privacy Policy (English)</h2>
-    <p class="legal-meta">Last updated: December 2026. Sections 2 to 8 apply to ThinkNode 2.0 and later, section 10 to version 1.</p>
-    <h2 id="en-controller">1. Controller</h2>
-    <p><strong>Connexa GmbH</strong><br>Wilerstrasse 82, 8370 Sirnach, Switzerland<br>UID: CHE-196.465.062<br>E-Mail: <a href="mailto:privacy@connexa-gmbh.ch">privacy@connexa-gmbh.ch</a></p>
-    <h2 id="en-principle">2. Principle</h2>
-    <p>ThinkNode has no account and no server of its own. The app contains no ads, no analytics and no tracking.</p>
-    <h2 id="en-maps">3. Maps, notes and photos</h2>
-    <p>Your content is stored on your device and, if iCloud is on, in your private iCloud database at Apple. Connexa cannot access it.</p>
-    <h2 id="en-share">4. Working together</h2>
-    <p>A shared map is visible only to the people you invite. Sharing uses Apple’s iCloud sharing.</p>
-    <h2 id="en-ai">5. Apple Intelligence</h2>
-    <p>Suggestions are created on your device. Your texts are not sent to us or to third parties for this.</p>
-    <h2 id="en-purchases">6. Purchases</h2>
-    <p>Purchases and subscriptions are handled by Apple. We receive no payment details.</p>
-    <h2 id="en-import">7. Import from ThinkNode 1 (optional)</h2>
-    <p>People who used version 1 with an e-mail account can sign in once to the old service (Google Firebase) and copy their maps. The e-mail address and password are sent to Google over an encrypted connection. ThinkNode does not store the password. The old account and its maps can then be deleted in the app.</p>
-    <h2 id="en-delete">8. Deletion</h2>
-    <p>In the app under Settings with “Delete All Maps”, or in your device’s iCloud settings.</p>
-    <h2 id="en-rights">9. Your rights</h2>
-    <p>Under the Swiss FADP and the GDPR you have the right to access, correct, delete and export your data. Write to <a href="mailto:privacy@connexa-gmbh.ch">privacy@connexa-gmbh.ch</a>.</p>
-    <h2 id="en-version1">10. ThinkNode version 1</h2>
-    <p>Version 1 uses an account with name and e-mail address. The account and its maps are stored with Google Firebase and are used only to provide the app’s features. You can have them deleted through the import in version 2 or by writing to us.</p>
-    </div>
-    </div>
-  </div>
-</section>
-
-</main>
-
-<script src="../shared.js"></script>
-</body>
-</html>
+        /* Seitenwechsel zu einer App: Ihr Symbol fliegt mit und wird auf der neuen Seite zur Lampe (Regeln in global.css). */
+        var lamp;
+        var name = function (icon, change) {
+          icon.style.viewTransitionName = 'lamp';
+          var done = function () { icon.style.viewTransitionName = ''; };
+          change.finished.then(done, done);
+        };
+        addEventListener('click', function (e) {
+          var a = e.target.closest('a[href^="/apps/"]');
+          lamp = a && (a.querySelector('.icon') || (a.closest('[data-vt]') || a).querySelector('.icon'));
+        }, true);
+        addEventListener('pageswap', function (e) { if (e.viewTransition && lamp) name(lamp, e.viewTransition); });
+        addEventListener('pagereveal', function (e) {
+          var icon = e.viewTransition && document.querySelector('.show .scene .icon');
+          var r = icon && icon.getBoundingClientRect();
+          if (!r || r.bottom < 0) return;
+          d.dataset.via = 'lamp';
+          d.style.setProperty('--vx', r.left + r.width / 2 + 'px');
+          d.style.setProperty('--vy', r.top + r.height / 2 + 'px');
+          name(icon, e.viewTransition);
+        });
+      })(document.documentElement);
+    </script><title>Datenschutz ThinkNode | Connexa GmbH</title><meta name="description" content="Datenschutzerklärung für die App ThinkNode der Connexa GmbH, auf Deutsch und Englisch."><link rel="canonical" href="https://connexa-gmbh.ch/privacy/thinknode/"><link rel="preload" href="/_a/jost-latin.BzT6BTit.woff2" as="font" type="font/woff2" crossorigin><link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" href="/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#fff"><meta property="og:type" content="website"><meta property="og:site_name" content="Connexa GmbH"><meta property="og:locale" content="de_CH"><meta property="og:title" content="Datenschutz ThinkNode | Connexa GmbH"><meta property="og:description" content="Datenschutzerklärung für die App ThinkNode der Connexa GmbH, auf Deutsch und Englisch."><meta property="og:url" content="https://connexa-gmbh.ch/privacy/thinknode/"><meta property="og:image" content="https://connexa-gmbh.ch/og/thinknode.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="/_a/Base.BExHLQ3l.css"><link rel="stylesheet" href="/_a/DocPage.CETu-YTi.css"></head><body><a class="skip" href="#inhalt">Zum Inhalt</a><div><header class="header wrap"><a class="brand" href="/" aria-label="Connexa, zur Startseite"><svg viewBox="0 0 624 792" fill="currentColor" aria-hidden="true"><circle cx="227" cy="60" r="27"></circle><circle cx="312" cy="43" r="27"></circle><circle cx="397.5" cy="60" r="27"></circle><path d="M252.5 130 16 639 67 707zM312 130 272 776H352zM371.5 130 608 639 557 707z"></path></svg>Connexa</a><button class="menu-btn" type="button" popovertarget="nav">Menü</button><nav class="nav" id="nav" popover aria-label="Hauptnavigation"><button class="menu-btn close" type="button" popovertarget="nav" popovertargetaction="hide">Schliessen</button><ul><li><a href="/apps/">Apps</a></li><li><a href="/leistungen/">Leistungen</a></li><li><a href="/ueber-uns/">Über uns</a></li><li><a href="/support/">Support</a></li><li><a href="/kontakt/">Kontakt</a></li></ul></nav></header></div><main id="inhalt" tabindex="-1"><div class="doc wrap" data-astro-cid-ecugnumn><header data-astro-cid-ecugnumn><h1 data-astro-cid-ecugnumn>Datenschutz ThinkNode</h1><p class="lead" data-astro-cid-ecugnumn>Datenschutzerklärung für die App ThinkNode. English version below.</p><p class="muted date" data-astro-cid-ecugnumn>Stand Dezember 2026</p></header><nav class="toc" aria-label="Auf dieser Seite" data-astro-cid-ecugnumn><h2 data-astro-cid-ecugnumn>Auf dieser Seite</h2><ul data-astro-cid-ecugnumn><li data-astro-cid-ecugnumn><a href="#verantwortlich" data-astro-cid-ecugnumn>1. Verantwortliche Stelle</a></li><li data-astro-cid-ecugnumn><a href="#grundsatz" data-astro-cid-ecugnumn>2. Grundsatz</a></li><li data-astro-cid-ecugnumn><a href="#maps" data-astro-cid-ecugnumn>3. Maps, Notizen und Fotos</a></li><li data-astro-cid-ecugnumn><a href="#teilen" data-astro-cid-ecugnumn>4. Gemeinsam arbeiten</a></li><li data-astro-cid-ecugnumn><a href="#ai" data-astro-cid-ecugnumn>5. Apple Intelligence</a></li><li data-astro-cid-ecugnumn><a href="#kaeufe" data-astro-cid-ecugnumn>6. Käufe</a></li><li data-astro-cid-ecugnumn><a href="#import" data-astro-cid-ecugnumn>7. Import aus ThinkNode 1 (freiwillig)</a></li><li data-astro-cid-ecugnumn><a href="#loeschen" data-astro-cid-ecugnumn>8. Löschen</a></li><li data-astro-cid-ecugnumn><a href="#rechte" data-astro-cid-ecugnumn>9. Deine Rechte</a></li><li data-astro-cid-ecugnumn><a href="#version1" data-astro-cid-ecugnumn>10. ThinkNode Version 1</a></li><li data-astro-cid-ecugnumn><a href="#en" lang="en" data-astro-cid-ecugnumn>ThinkNode Privacy Policy (English)</a></li></ul></nav><details class="toc-small" data-astro-cid-ecugnumn><summary data-astro-cid-ecugnumn>Auf dieser Seite</summary><ul data-astro-cid-ecugnumn><li data-astro-cid-ecugnumn><a href="#verantwortlich" data-astro-cid-ecugnumn>1. Verantwortliche Stelle</a></li><li data-astro-cid-ecugnumn><a href="#grundsatz" data-astro-cid-ecugnumn>2. Grundsatz</a></li><li data-astro-cid-ecugnumn><a href="#maps" data-astro-cid-ecugnumn>3. Maps, Notizen und Fotos</a></li><li data-astro-cid-ecugnumn><a href="#teilen" data-astro-cid-ecugnumn>4. Gemeinsam arbeiten</a></li><li data-astro-cid-ecugnumn><a href="#ai" data-astro-cid-ecugnumn>5. Apple Intelligence</a></li><li data-astro-cid-ecugnumn><a href="#kaeufe" data-astro-cid-ecugnumn>6. Käufe</a></li><li data-astro-cid-ecugnumn><a href="#import" data-astro-cid-ecugnumn>7. Import aus ThinkNode 1 (freiwillig)</a></li><li data-astro-cid-ecugnumn><a href="#loeschen" data-astro-cid-ecugnumn>8. Löschen</a></li><li data-astro-cid-ecugnumn><a href="#rechte" data-astro-cid-ecugnumn>9. Deine Rechte</a></li><li data-astro-cid-ecugnumn><a href="#version1" data-astro-cid-ecugnumn>10. ThinkNode Version 1</a></li><li data-astro-cid-ecugnumn><a href="#en" lang="en" data-astro-cid-ecugnumn>ThinkNode Privacy Policy (English)</a></li></ul></details><div class="text" data-astro-cid-ecugnumn><div data-astro-cid-ecugnumn><section id="verantwortlich" data-astro-cid-ecugnumn><h2 data-astro-cid-ecugnumn>1. Verantwortliche Stelle</h2><p data-astro-cid-ecugnumn><strong>Connexa GmbH</strong><br>Wilerstrasse 82, 8370 Sirnach, Schweiz<br>UID: CHE-196.465.062<br>E-Mail: <a href="mailto:privacy@connexa-gmbh.ch">privacy@connexa-gmbh.ch</a></p></section><section id="grundsatz" data-astro-cid-ecugnumn><h2 data-astro-cid-ecugnumn>2. Grundsatz</h2><p data-astro-cid-ecugnumn>ThinkNode hat kein eigenes Konto und keinen eigenen Server. Die App enthält keine Werbung, keine Analyse und kein Tracking.</p></section><section id="maps" data-astro-cid-ecugnumn><h2 data-astro-cid-ecugnumn>3. Maps, Notizen und Fotos</h2><p data-astro-cid-ecugnumn>Deine Inhalte liegen auf deinem Gerät und, falls iCloud aktiv ist, in deiner privaten iCloud-Datenbank bei Apple. Connexa hat darauf keinen Zugriff.</p></section><section id="teilen" data-astro-cid-ecugnumn><h2 data-astro-cid-ecugnumn>4. Gemeinsam arbeiten</h2><p data-astro-cid-ecugnumn>Eine geteilte Map sehen nur die Personen, die du einlädst. Das Teilen läuft über Apples iCloud-Freigabe.</p></section><section id="ai" data-astro-cid-ecugnumn><h2 data-astro-cid-ecugnumn>5. Apple Intelligence</h2><p data-astro-cid-ecugnumn>Vorschläge entstehen auf deinem Gerät. Deine Texte werden dafür nicht an uns oder Dritte gesendet.</p></section><section id="kaeufe" data-astro-cid-ecugnumn><h2 data-astro-cid-ecugnumn>6. Käufe</h2><p data-astro-cid-ecugnumn>Käufe und Abos wickelt Apple ab. Wir erhalten keine Zahlungsdaten.</p></section><section id="import" data-astro-cid-ecugnumn><h2 data-astro-cid-ecugnumn>7. Import aus ThinkNode 1 (freiwillig)</h2><p data-astro-cid-ecugnumn>Wer Version 1 mit einem E-Mail-Konto genutzt hat, kann sich einmalig beim alten Dienst (Google Firebase) anmelden und die eigenen Maps übernehmen. Dafür werden E-Mail-Adresse und Passwort verschlüsselt an Google übertragen. ThinkNode speichert das Passwort nicht. Das alte Konto und seine Maps lassen sich danach in der App löschen.</p></section><section id="loeschen" data-astro-cid-ecugnumn><h2 data-astro-cid-ecugnumn>8. Löschen</h2><p data-astro-cid-ecugnumn>In der App unter Einstellungen mit „Alle Maps löschen“ oder in den iCloud-Einstellungen deines Geräts.</p></section><section id="rechte" data-astro-cid-ecugnumn><h2 data-astro-cid-ecugnumn>9. Deine Rechte</h2><p data-astro-cid-ecugnumn>Du hast nach DSG und DSGVO das Recht auf Auskunft, Berichtigung, Löschung und Datenübertragbarkeit. Schreib uns dafür an <a href="mailto:privacy@connexa-gmbh.ch">privacy@connexa-gmbh.ch</a>.</p></section><section id="version1" data-astro-cid-ecugnumn><h2 data-astro-cid-ecugnumn>10. ThinkNode Version 1</h2><p data-astro-cid-ecugnumn>Die Abschnitte 2 bis 8 gelten ab Version 2.0. Version 1 nutzt ein Konto mit Name und E-Mail-Adresse. Konto und Maps werden dort bei Google Firebase gespeichert und nur für die Funktionen der App verwendet. Eine Löschung ist über den Import in Version 2 oder per E-Mail an uns möglich.</p></section></div><div lang="en" id="en" class="second" data-astro-cid-ecugnumn><h2 class="part" data-astro-cid-ecugnumn>ThinkNode Privacy Policy (English)</h2><p class="lead" data-astro-cid-ecugnumn>Last updated: December 2026. Sections 2 to 8 apply to ThinkNode 2.0 and later, section 10 to version 1.</p><section id="en-controller" data-astro-cid-ecugnumn><h2 data-astro-cid-ecugnumn>1. Controller</h2><p data-astro-cid-ecugnumn><strong>Connexa GmbH</strong><br>Wilerstrasse 82, 8370 Sirnach, Switzerland<br>UID: CHE-196.465.062<br>E-Mail: <a href="mailto:privacy@connexa-gmbh.ch">privacy@connexa-gmbh.ch</a></p></section><section id="en-principle" data-astro-cid-ecugnumn><h2 data-astro-cid-ecugnumn>2. Principle</h2><p data-astro-cid-ecugnumn>ThinkNode has no account and no server of its own. The app contains no ads, no analytics and no tracking.</p></section><section id="en-maps" data-astro-cid-ecugnumn><h2 data-astro-cid-ecugnumn>3. Maps, notes and photos</h2><p data-astro-cid-ecugnumn>Your content is stored on your device and, if iCloud is on, in your private iCloud database at Apple. Connexa cannot access it.</p></section><section id="en-sharing" data-astro-cid-ecugnumn><h2 data-astro-cid-ecugnumn>4. Working together</h2><p data-astro-cid-ecugnumn>A shared map is visible only to the people you invite. Sharing uses Apple’s iCloud sharing.</p></section><section id="en-ai" data-astro-cid-ecugnumn><h2 data-astro-cid-ecugnumn>5. Apple Intelligence</h2><p data-astro-cid-ecugnumn>Suggestions are created on your device. Your texts are not sent to us or to third parties for this.</p></section><section id="en-purchases" data-astro-cid-ecugnumn><h2 data-astro-cid-ecugnumn>6. Purchases</h2><p data-astro-cid-ecugnumn>Purchases and subscriptions are handled by Apple. We receive no payment details.</p></section><section id="en-import" data-astro-cid-ecugnumn><h2 data-astro-cid-ecugnumn>7. Import from ThinkNode 1 (optional)</h2><p data-astro-cid-ecugnumn>People who used version 1 with an e-mail account can sign in once to the old service (Google Firebase) and copy their maps. The e-mail address and password are sent to Google over an encrypted connection. ThinkNode does not store the password. The old account and its maps can then be deleted in the app.</p></section><section id="en-deletion" data-astro-cid-ecugnumn><h2 data-astro-cid-ecugnumn>8. Deletion</h2><p data-astro-cid-ecugnumn>In the app under Settings with “Delete All Maps”, or in your device’s iCloud settings.</p></section><section id="en-rights" data-astro-cid-ecugnumn><h2 data-astro-cid-ecugnumn>9. Your rights</h2><p data-astro-cid-ecugnumn>Under the Swiss FADP and the GDPR you have the right to access, correct, delete and export your data. Write to <a href="mailto:privacy@connexa-gmbh.ch">privacy@connexa-gmbh.ch</a>.</p></section><section id="en-version1" data-astro-cid-ecugnumn><h2 data-astro-cid-ecugnumn>10. ThinkNode version 1</h2><p data-astro-cid-ecugnumn>Version 1 uses an account with name and e-mail address. The account and its maps are stored with Google Firebase and are used only to provide the app’s features. You can have them deleted through the import in version 2 or by writing to us.</p></section></div></div></div></main><footer class="footer wrap"><div class="cols"><div class="mark"><svg viewBox="0 0 624 792" fill="currentColor" aria-hidden="true"><circle cx="227" cy="60" r="27"></circle><circle cx="312" cy="43" r="27"></circle><circle cx="397.5" cy="60" r="27"></circle><path d="M252.5 130 16 639 67 707zM312 130 272 776H352zM371.5 130 608 639 557 707z"></path></svg><address>Connexa GmbH<br>Wilerstrasse 82<br>8370 Sirnach<br>Schweiz<br><a href="mailto:info@connexa-gmbh.ch">info@connexa-gmbh.ch</a></address></div><nav class="apps" aria-labelledby="f-apps"><h2 id="f-apps"><a href="/apps/">Apps</a></h2><ul class="two"><li><a href="/apps/heartdistance/">HeartDistance</a></li><li><a href="/apps/krypta/">Krypta</a></li><li><a href="/apps/nomask/">NoMask</a></li><li><a href="/apps/hideout/">Hideout</a></li><li><a href="/apps/sparecam/">SpareCam</a></li><li><a href="/apps/autocam/">Autocam</a></li><li><a href="/apps/fakecheck/">FakeCheck</a></li><li><a href="/apps/allmind/">AllMind AI</a></li><li><a href="/apps/collective-ai/">Collective AI</a></li><li><a href="/apps/quiet/">Quiet</a></li><li><a href="/apps/thinknode/">ThinkNode</a></li><li><a href="/apps/levelup-english/">LevelUp English B2</a></li><li><a href="/apps/bluelocation/">BlueLocation</a></li><li><a href="/apps/notruths-justdares/">NoTruths JustDares</a></li><li><a href="/apps/bluetooth-finder/">Bluetooth Finder</a></li></ul></nav><nav aria-labelledby="f-firm"><h2 id="f-firm">Firma</h2><ul><li><a href="/leistungen/">Leistungen</a></li><li><a href="/ueber-uns/">Über uns</a></li><li><a href="/support/">Support</a></li><li><a href="/kontakt/">Kontakt</a></li></ul></nav><nav aria-labelledby="f-legal"><h2 id="f-legal">Rechtliches</h2><ul><li><a href="/impressum/">Impressum</a></li><li><a href="/datenschutz/">Datenschutz</a></li><li><a href="/agb/">AGB</a></li><li><a href="/cookies/">Cookies</a></li><li><a href="/kinderschutz/">Kinderschutz</a></li><li><a href="/community/">Community-Regeln</a></li><li><a href="/barrierefreiheit/">Barrierefreiheit</a></li><li><a href="/datenanfrage/">Datenanfrage</a></li></ul></nav></div><p class="end">© 2026 Connexa GmbH</p></footer><script type="module" src="/_a/Base.astro_astro_type_script_index_0_lang.iYBMVvas.js"></script><script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.*"}}]},"eagerness":"moderate"}]}</script></body></html>

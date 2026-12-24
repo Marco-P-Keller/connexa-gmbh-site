@@ -1,168 +1,30 @@
-<!DOCTYPE html>
-<html lang="de" class="js">
-<head>
-  <meta charset="UTF-8"/>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <meta name="theme-color" content="#05060A"/>
-  <title>Datenschutz Just100 — Connexa GmbH</title>
-  <meta name="description" content="Datenschutzerklärung für Just100 — die Social App mit maximal 100 Kontakten."/>
-  <link rel="icon" href="../LogoV1.jpg" type="image/jpeg"/>
-  <link rel="stylesheet" href="../styles.css"/>
-  <link rel="preconnect" href="https://fonts.googleapis.com"/>
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet"/>
-  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
-  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
-  <script defer src="https://cdn.jsdelivr.net/npm/lenis@1.0.42/dist/lenis.min.js"></script>
-</head>
-<body>
+<!DOCTYPE html><html lang="de-CH" style="background:#fff"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><script>
+      /* Bewegung nur, wenn sie erwünscht ist und der Browser sie beherrscht. Meldet sich motion.ts nicht, bleibt die ruhige Fassung. */
+      (function (d) {
+        if (!matchMedia('(prefers-reduced-motion: no-preference)').matches || !window.CSS || !CSS.supports('height', '100lvh') || !CSS.supports('overflow', 'clip')) return;
+        d.classList.add('motion');
+        addEventListener('load', function () { setTimeout(function () { d.dataset.motion || d.classList.remove('motion'); }, 2500); });
 
-<a href="#main" class="skip-link">Skip to content</a>
-<div class="reading-progress" aria-hidden="true"></div>
-
-<main id="main">
-
-<section class="page-hero">
-  <div class="page-hero__inner u-reveal">
-    <span class="eyebrow">Rechtliches</span>
-    <h1>Datenschutz <span class="serif">Just100.</span></h1>
-    <p>App-spezifische Datenschutzerklärung für Just100 — welche Daten erhoben werden und wofür.</p>
-  </div>
-</section>
-
-<section class="section section--light">
-  <div class="legal-layout u-reveal">
-    <aside class="legal-toc" aria-label="Inhaltsverzeichnis">
-      <div class="legal-toc__title">Inhalt</div>
-      <ul>
-        <li><a href="#1-verantwortliche-stelle">1. Verantwortliche Stelle</a></li>
-        <li><a href="#2-erhobene-daten">2. Erhobene Daten</a></li>
-        <li><a href="#3-zweck-der-datenverarbeitung">3. Zweck der Datenverarbeitung</a></li>
-        <li><a href="#4-rechtsgrundlage">4. Rechtsgrundlage</a></li>
-        <li><a href="#5-speicherdauer">5. Speicherdauer</a></li>
-        <li><a href="#6-drittanbieter">6. Drittanbieter</a></li>
-        <li><a href="#7-datenweitergabe">7. Datenweitergabe</a></li>
-        <li><a href="#8-deine-rechte">8. Deine Rechte</a></li>
-        <li><a href="#9-datensicherheit">9. Datensicherheit</a></li>
-        <li><a href="#10-kinder">10. Kinder</a></li>
-        <li><a href="#11-anderungen-dieser-datenschutzerklarung">11. Änderungen dieser Datenschutzerklärung</a></li>
-      </ul>
-    </aside>
-    <div class="legal-content">
-      <p class="legal-meta">Letzte Aktualisierung: April 2025 · Connexa GmbH</p>
-<h2 id="1-verantwortliche-stelle">1. Verantwortliche Stelle</h2>
-    <p><strong>Connexa GmbH</strong><br>Wilerstrasse 82, 8370 Sirnach, Schweiz<br>UID: CHE-196.465.062<br>E-Mail: <a href="mailto:privacy@connexa-gmbh.ch">privacy@connexa-gmbh.ch</a></p>
-  
-
-  
-    <h2 id="2-erhobene-daten">2. Erhobene Daten</h2>
-    <h3>2.1 Registrierungsdaten</h3>
-    <ul>
-      <li>Benutzername (frei wählbar, kein Klarname erforderlich)</li>
-      <li>E-Mail-Adresse (für Kontovalidierung)</li>
-      <li>Optionales Profilbild</li>
-    </ul>
-    <h3>2.2 Nutzungsdaten</h3>
-    <ul>
-      <li>Kontaktliste (maximal 100 Einträge)</li>
-      <li>Nachrichten und Beiträge (ende-zu-ende verschlüsselt)</li>
-      <li>Anonymisierte Nutzungsstatistiken (Öffnungsrate, Sessiondauer)</li>
-    </ul>
-    <h3>2.3 Technische Daten</h3>
-    <ul>
-      <li>Push-Notification-Token (für Benachrichtigungen)</li>
-      <li>Gerätetype, OS-Version (für Kompatibilität)</li>
-      <li>Absturzberichte (anonymisiert)</li>
-    </ul>
-  
-
-  
-    <h2 id="3-zweck-der-datenverarbeitung">3. Zweck der Datenverarbeitung</h2>
-    <ul>
-      <li>Bereitstellung der App-Funktionalität (Kontakte, Nachrichten, Profil)</li>
-      <li>Kontoauthentifizierung und Sicherheit</li>
-      <li>Versand von Push-Benachrichtigungen</li>
-      <li>Fehlerbehebung und technische Wartung</li>
-      <li>Einhaltung gesetzlicher Verpflichtungen</li>
-    </ul>
-  
-
-  
-    <h2 id="4-rechtsgrundlage">4. Rechtsgrundlage</h2>
-    <ul>
-      <li>Vertragserfüllung (DSG Art. 31 / DSGVO Art. 6 Abs. 1 lit. b): Kernfunktionen der App</li>
-      <li>Berechtigtes Interesse (DSG Art. 31 / DSGVO Art. 6 Abs. 1 lit. f): Fehlerbehebung, Sicherheit</li>
-      <li>Einwilligung (DSGVO Art. 6 Abs. 1 lit. a): Push-Benachrichtigungen</li>
-    </ul>
-  
-
-  
-    <h2 id="5-speicherdauer">5. Speicherdauer</h2>
-    <ul>
-      <li>Profildaten: Bis zur Kontolöschung</li>
-      <li>Nachrichten: 90 Tage nach dem Lesen (dann automatisch gelöscht)</li>
-      <li>Anonyme Nutzungsstatistiken: 12 Monate</li>
-      <li>Absturzberichte: 30 Tage</li>
-    </ul>
-  
-
-  
-    <h2 id="6-drittanbieter">6. Drittanbieter</h2>
-    <p>Just100 nutzt folgende Drittanbieter:</p>
-    <ul>
-      <li><strong>Firebase (Google LLC)</strong> — Push-Benachrichtigungen, Authentifizierung. Datenschutz: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">firebase.google.com/support/privacy</a></li>
-      <li><strong>Sentry</strong> — Anonymisierte Absturzberichte. Datenschutz: <a href="https://sentry.io/privacy/" target="_blank" rel="noopener">sentry.io/privacy</a></li>
-    </ul>
-    <p style="margin-top:0.75rem;">Mit allen Drittanbietern bestehen Datenschutzvereinbarungen (DPA). Daten werden ausschliesslich für die genannten Zwecke verwendet. Kein Verkauf von Nutzerdaten an Werbetreibende.</p>
-  
-
-  
-    <h2 id="7-datenweitergabe">7. Datenweitergabe</h2>
-    <p>Deine Daten werden nicht an Dritte für Werbe- oder Marketingzwecke weitergegeben. Nachrichten sind ende-zu-ende verschlüsselt — Connexa hat keinen Zugang zu deren Inhalt.</p>
-  
-
-  
-    <h2 id="8-deine-rechte">8. Deine Rechte</h2>
-    <ul>
-      <li><strong>Auskunft:</strong> Welche Daten wir über dich speichern</li>
-      <li><strong>Berichtigung:</strong> Korrektur falscher Daten</li>
-      <li><strong>Löschung:</strong> In der App unter Einstellungen → Konto löschen oder per E-Mail</li>
-      <li><strong>Datenexport:</strong> Export deiner Daten auf Anfrage</li>
-      <li><strong>Widerspruch:</strong> Gegen die Verarbeitung deiner Daten</li>
-    </ul>
-    <p style="margin-top:0.75rem;">Anfragen: <a href="mailto:privacy@connexa-gmbh.ch">privacy@connexa-gmbh.ch</a> — Antwort innert 30 Tagen.</p>
-  
-
-  
-    <h2 id="9-datensicherheit">9. Datensicherheit</h2>
-    <p>Nachrichten sind ende-zu-ende verschlüsselt (Signal-Protokoll). Verbindungen zum Server erfolgen ausschliesslich über TLS 1.3. Server sind in der Schweiz gehostet. Regelmässige Sicherheitsaudits.</p>
-  
-
-  
-    <h2 id="10-kinder">10. Kinder</h2>
-    <p>Just100 richtet sich an Personen ab 16 Jahren. Personen unter 16 Jahren dürfen Just100 nur mit Einwilligung eines Erziehungsberechtigten nutzen. Konten von Minderjährigen unter 13 Jahren werden gelöscht.</p>
-  
-
-  
-    <h2 id="11-anderungen-dieser-datenschutzerklarung">11. Änderungen dieser Datenschutzerklärung</h2>
-    <p>Bei wesentlichen Änderungen informieren wir dich per Push-Benachrichtigung oder E-Mail mindestens 30 Tage im Voraus. Die jeweils aktuelle Version ist auf dieser Seite verfügbar.</p>
-    </div>
-  </div>
-</section>
-
-<section class="final-cta">
-  <div class="final-cta__inner u-reveal">
-    <h2>Fragen? <span class="serif">Schreib uns.</span></h2>
-    <p>Unser Datenschutzteam antwortet persönlich — auf Deutsch, Französisch oder Englisch.</p>
-    <div class="cluster">
-      <a href="mailto:privacy@connexa-gmbh.ch" class="btn btn--primary" data-magnetic>privacy@connexa-gmbh.ch</a>
-      <a href="../contact.html" class="btn btn--secondary" data-magnetic>Kontakt</a>
-    </div>
-  </div>
-</section>
-
-</main>
-
-<script src="../shared.js"></script>
-</body>
-</html>
+        /* Seitenwechsel zu einer App: Ihr Symbol fliegt mit und wird auf der neuen Seite zur Lampe (Regeln in global.css). */
+        var lamp;
+        var name = function (icon, change) {
+          icon.style.viewTransitionName = 'lamp';
+          var done = function () { icon.style.viewTransitionName = ''; };
+          change.finished.then(done, done);
+        };
+        addEventListener('click', function (e) {
+          var a = e.target.closest('a[href^="/apps/"]');
+          lamp = a && (a.querySelector('.icon') || (a.closest('[data-vt]') || a).querySelector('.icon'));
+        }, true);
+        addEventListener('pageswap', function (e) { if (e.viewTransition && lamp) name(lamp, e.viewTransition); });
+        addEventListener('pagereveal', function (e) {
+          var icon = e.viewTransition && document.querySelector('.show .scene .icon');
+          var r = icon && icon.getBoundingClientRect();
+          if (!r || r.bottom < 0) return;
+          d.dataset.via = 'lamp';
+          d.style.setProperty('--vx', r.left + r.width / 2 + 'px');
+          d.style.setProperty('--vy', r.top + r.height / 2 + 'px');
+          name(icon, e.viewTransition);
+        });
+      })(document.documentElement);
+    </script><title>Datenschutz Just100 | Connexa GmbH</title><meta name="description" content="Datenschutzerklärung für Just100: welche Daten erhoben werden und wofür."><meta name="robots" content="noindex"><link rel="preload" href="/_a/jost-latin.BzT6BTit.woff2" as="font" type="font/woff2" crossorigin><link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" href="/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#fff"><meta property="og:type" content="website"><meta property="og:site_name" content="Connexa GmbH"><meta property="og:locale" content="de_CH"><meta property="og:title" content="Datenschutz Just100 | Connexa GmbH"><meta property="og:description" content="Datenschutzerklärung für Just100: welche Daten erhoben werden und wofür."><meta property="og:url" content="https://connexa-gmbh.ch/privacy/just100/"><meta property="og:image" content="https://connexa-gmbh.ch/og/connexa.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="/_a/Base.BExHLQ3l.css"><link rel="stylesheet" href="/_a/DocPage.CETu-YTi.css"></head><body><a class="skip" href="#inhalt">Zum Inhalt</a><div><header class="header wrap"><a class="brand" href="/" aria-label="Connexa, zur Startseite"><svg viewBox="0 0 624 792" fill="currentColor" aria-hidden="true"><circle cx="227" cy="60" r="27"></circle><circle cx="312" cy="43" r="27"></circle><circle cx="397.5" cy="60" r="27"></circle><path d="M252.5 130 16 639 67 707zM312 130 272 776H352zM371.5 130 608 639 557 707z"></path></svg>Connexa</a><button class="menu-btn" type="button" popovertarget="nav">Menü</button><nav class="nav" id="nav" popover aria-label="Hauptnavigation"><button class="menu-btn close" type="button" popovertarget="nav" popovertargetaction="hide">Schliessen</button><ul><li><a href="/apps/">Apps</a></li><li><a href="/leistungen/">Leistungen</a></li><li><a href="/ueber-uns/">Über uns</a></li><li><a href="/support/">Support</a></li><li><a href="/kontakt/">Kontakt</a></li></ul></nav></header></div><main id="inhalt" tabindex="-1"><div class="doc wrap" data-astro-cid-ecugnumn><header data-astro-cid-ecugnumn><h1 data-astro-cid-ecugnumn>Datenschutz Just100</h1><p class="lead" data-astro-cid-ecugnumn>Welche Daten Just100 erhebt und wofür.</p></header><nav class="toc" aria-label="Auf dieser Seite" data-astro-cid-ecugnumn><h2 data-astro-cid-ecugnumn>Auf dieser Seite</h2><ul data-astro-cid-ecugnumn><li data-astro-cid-ecugnumn><a href="#verantwortlich" data-astro-cid-ecugnumn>Verantwortliche Stelle</a></li><li data-astro-cid-ecugnumn><a href="#daten" data-astro-cid-ecugnumn>Erhobene Daten</a></li><li data-astro-cid-ecugnumn><a href="#zweck" data-astro-cid-ecugnumn>Zweck</a></li><li data-astro-cid-ecugnumn><a href="#speicherdauer" data-astro-cid-ecugnumn>Speicherdauer</a></li><li data-astro-cid-ecugnumn><a href="#anbieter" data-astro-cid-ecugnumn>Eingesetzte Dienste</a></li><li data-astro-cid-ecugnumn><a href="#rechte" data-astro-cid-ecugnumn>Deine Rechte</a></li><li data-astro-cid-ecugnumn><a href="#kinder" data-astro-cid-ecugnumn>Alter</a></li><li data-astro-cid-ecugnumn><a href="#aenderungen" data-astro-cid-ecugnumn>Änderungen</a></li></ul></nav><details class="toc-small" data-astro-cid-ecugnumn><summary data-astro-cid-ecugnumn>Auf dieser Seite</summary><ul data-astro-cid-ecugnumn><li data-astro-cid-ecugnumn><a href="#verantwortlich" data-astro-cid-ecugnumn>Verantwortliche Stelle</a></li><li data-astro-cid-ecugnumn><a href="#daten" data-astro-cid-ecugnumn>Erhobene Daten</a></li><li data-astro-cid-ecugnumn><a href="#zweck" data-astro-cid-ecugnumn>Zweck</a></li><li data-astro-cid-ecugnumn><a href="#speicherdauer" data-astro-cid-ecugnumn>Speicherdauer</a></li><li data-astro-cid-ecugnumn><a href="#anbieter" data-astro-cid-ecugnumn>Eingesetzte Dienste</a></li><li data-astro-cid-ecugnumn><a href="#rechte" data-astro-cid-ecugnumn>Deine Rechte</a></li><li data-astro-cid-ecugnumn><a href="#kinder" data-astro-cid-ecugnumn>Alter</a></li><li data-astro-cid-ecugnumn><a href="#aenderungen" data-astro-cid-ecugnumn>Änderungen</a></li></ul></details><div class="text" data-astro-cid-ecugnumn><div data-astro-cid-ecugnumn><section id="verantwortlich" data-astro-cid-ecugnumn><h2 data-astro-cid-ecugnumn>Verantwortliche Stelle</h2><p data-astro-cid-ecugnumn><strong>Connexa GmbH</strong><br>Wilerstrasse 82, 8370 Sirnach, Schweiz<br>UID: CHE-196.465.062<br>E-Mail: <a href="mailto:privacy@connexa-gmbh.ch">privacy@connexa-gmbh.ch</a></p></section><section id="daten" data-astro-cid-ecugnumn><h2 data-astro-cid-ecugnumn>Erhobene Daten</h2><h3 data-astro-cid-ecugnumn>Registrierung</h3><ul data-astro-cid-ecugnumn><li data-astro-cid-ecugnumn>Benutzername (frei wählbar, kein Klarname erforderlich)</li><li data-astro-cid-ecugnumn>E-Mail-Adresse (für die Kontovalidierung)</li><li data-astro-cid-ecugnumn>Profilbild (freiwillig)</li></ul><h3 data-astro-cid-ecugnumn>Nutzung</h3><ul data-astro-cid-ecugnumn><li data-astro-cid-ecugnumn>Kontaktliste (maximal 100 Einträge)</li><li data-astro-cid-ecugnumn>Nachrichten und Beiträge (Ende-zu-Ende-verschlüsselt)</li><li data-astro-cid-ecugnumn>Anonymisierte Nutzungsstatistik (Öffnungsrate, Dauer)</li></ul><h3 data-astro-cid-ecugnumn>Technik</h3><ul data-astro-cid-ecugnumn><li data-astro-cid-ecugnumn>Push-Token für Benachrichtigungen</li><li data-astro-cid-ecugnumn>Gerätetyp und Version des Betriebssystems</li><li data-astro-cid-ecugnumn>Absturzberichte (anonymisiert)</li></ul></section><section id="zweck" data-astro-cid-ecugnumn><h2 data-astro-cid-ecugnumn>Zweck</h2><ul data-astro-cid-ecugnumn><li data-astro-cid-ecugnumn>Bereitstellung der Funktionen (Kontakte, Nachrichten, Profil)</li><li data-astro-cid-ecugnumn>Anmeldung und Sicherheit</li><li data-astro-cid-ecugnumn>Versand von Push-Benachrichtigungen</li><li data-astro-cid-ecugnumn>Fehlerbehebung und technische Wartung</li><li data-astro-cid-ecugnumn>Einhaltung gesetzlicher Pflichten</li></ul></section><section id="speicherdauer" data-astro-cid-ecugnumn><h2 data-astro-cid-ecugnumn>Speicherdauer</h2><ul data-astro-cid-ecugnumn><li data-astro-cid-ecugnumn>Profildaten: bis zur Löschung des Kontos</li><li data-astro-cid-ecugnumn>Nachrichten: 90 Tage nach dem Lesen, dann automatisch gelöscht</li><li data-astro-cid-ecugnumn>Anonyme Nutzungsstatistik: 12 Monate</li><li data-astro-cid-ecugnumn>Absturzberichte: 30 Tage</li></ul></section><section id="anbieter" data-astro-cid-ecugnumn><h2 data-astro-cid-ecugnumn>Eingesetzte Dienste</h2><ul data-astro-cid-ecugnumn><li data-astro-cid-ecugnumn><strong>Firebase (Google)</strong> für Anmeldung und Push-Benachrichtigungen (<a href="https://firebase.google.com/support/privacy">Datenschutz bei Firebase</a>)</li><li data-astro-cid-ecugnumn><strong>Sentry</strong> für anonymisierte Absturzberichte (<a href="https://sentry.io/privacy/">Datenschutz bei Sentry</a>)</li></ul><p data-astro-cid-ecugnumn>Wir verkaufen keine Daten und geben sie nicht für Werbung weiter. Nachrichten sind Ende-zu-Ende-verschlüsselt, wir können sie nicht lesen.</p></section><section id="rechte" data-astro-cid-ecugnumn><h2 data-astro-cid-ecugnumn>Deine Rechte</h2><p data-astro-cid-ecugnumn>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Herausgabe und Widerspruch. Dein Konto löschst du in der App unter Einstellungen oder per E-Mail an <a href="mailto:privacy@connexa-gmbh.ch">privacy@connexa-gmbh.ch</a>. Wir antworten innert 30 Tagen.</p></section><section id="kinder" data-astro-cid-ecugnumn><h2 data-astro-cid-ecugnumn>Alter</h2><p data-astro-cid-ecugnumn>Just100 richtet sich an Personen ab 16 Jahren. Wer jünger ist, braucht die Einwilligung einer erziehungsberechtigten Person. Konten von Kindern unter 13 Jahren löschen wir.</p></section><section id="aenderungen" data-astro-cid-ecugnumn><h2 data-astro-cid-ecugnumn>Änderungen</h2><p data-astro-cid-ecugnumn>Wir passen diese Erklärung an, wenn sich an der App etwas ändert. Es gilt die Fassung auf dieser Seite.</p></section></div></div></div></main><footer class="footer wrap"><div class="cols"><div class="mark"><svg viewBox="0 0 624 792" fill="currentColor" aria-hidden="true"><circle cx="227" cy="60" r="27"></circle><circle cx="312" cy="43" r="27"></circle><circle cx="397.5" cy="60" r="27"></circle><path d="M252.5 130 16 639 67 707zM312 130 272 776H352zM371.5 130 608 639 557 707z"></path></svg><address>Connexa GmbH<br>Wilerstrasse 82<br>8370 Sirnach<br>Schweiz<br><a href="mailto:info@connexa-gmbh.ch">info@connexa-gmbh.ch</a></address></div><nav class="apps" aria-labelledby="f-apps"><h2 id="f-apps"><a href="/apps/">Apps</a></h2><ul class="two"><li><a href="/apps/heartdistance/">HeartDistance</a></li><li><a href="/apps/krypta/">Krypta</a></li><li><a href="/apps/nomask/">NoMask</a></li><li><a href="/apps/hideout/">Hideout</a></li><li><a href="/apps/sparecam/">SpareCam</a></li><li><a href="/apps/autocam/">Autocam</a></li><li><a href="/apps/fakecheck/">FakeCheck</a></li><li><a href="/apps/allmind/">AllMind AI</a></li><li><a href="/apps/collective-ai/">Collective AI</a></li><li><a href="/apps/quiet/">Quiet</a></li><li><a href="/apps/thinknode/">ThinkNode</a></li><li><a href="/apps/levelup-english/">LevelUp English B2</a></li><li><a href="/apps/bluelocation/">BlueLocation</a></li><li><a href="/apps/notruths-justdares/">NoTruths JustDares</a></li><li><a href="/apps/bluetooth-finder/">Bluetooth Finder</a></li></ul></nav><nav aria-labelledby="f-firm"><h2 id="f-firm">Firma</h2><ul><li><a href="/leistungen/">Leistungen</a></li><li><a href="/ueber-uns/">Über uns</a></li><li><a href="/support/">Support</a></li><li><a href="/kontakt/">Kontakt</a></li></ul></nav><nav aria-labelledby="f-legal"><h2 id="f-legal">Rechtliches</h2><ul><li><a href="/impressum/">Impressum</a></li><li><a href="/datenschutz/">Datenschutz</a></li><li><a href="/agb/">AGB</a></li><li><a href="/cookies/">Cookies</a></li><li><a href="/kinderschutz/">Kinderschutz</a></li><li><a href="/community/">Community-Regeln</a></li><li><a href="/barrierefreiheit/">Barrierefreiheit</a></li><li><a href="/datenanfrage/">Datenanfrage</a></li></ul></nav></div><p class="end">© 2026 Connexa GmbH</p></footer><script type="module" src="/_a/Base.astro_astro_type_script_index_0_lang.iYBMVvas.js"></script><script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.*"}}]},"eagerness":"moderate"}]}</script></body></html>

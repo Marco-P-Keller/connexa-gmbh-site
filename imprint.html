@@ -1,127 +1,30 @@
-<!DOCTYPE html>
-<html lang="de" class="js">
-<head>
-  <meta charset="UTF-8"/>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <meta name="theme-color" content="#05060A"/>
-  <title>Impressum — Connexa GmbH</title>
-  <meta name="description" content="Impressum und rechtliche Angaben der Connexa GmbH, Sirnach, Schweiz."/>
-  <link rel="icon" href="LogoV1.jpg" type="image/jpeg"/>
-  <link rel="stylesheet" href="styles.css"/>
-  <link rel="preconnect" href="https://fonts.googleapis.com"/>
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet"/>
-  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
-  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
-  <script defer src="https://cdn.jsdelivr.net/npm/lenis@1.0.42/dist/lenis.min.js"></script>
-</head>
-<body>
+<!DOCTYPE html><html lang="de-CH" style="background:#fff"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><script>
+      /* Bewegung nur, wenn sie erwünscht ist und der Browser sie beherrscht. Meldet sich motion.ts nicht, bleibt die ruhige Fassung. */
+      (function (d) {
+        if (!matchMedia('(prefers-reduced-motion: no-preference)').matches || !window.CSS || !CSS.supports('height', '100lvh') || !CSS.supports('overflow', 'clip')) return;
+        d.classList.add('motion');
+        addEventListener('load', function () { setTimeout(function () { d.dataset.motion || d.classList.remove('motion'); }, 2500); });
 
-<a href="#main" class="skip-link">Skip to content</a>
-<div class="reading-progress" aria-hidden="true"></div>
-
-<main id="main">
-
-<section class="page-hero">
-  <div class="page-hero__inner u-reveal">
-    <span class="eyebrow">Rechtliches</span>
-    <h1><span class="serif">Impressum.</span></h1>
-    <p>Rechtliche Angaben zu Connexa GmbH gemäss Schweizer Obligationenrecht und europäischer Anbieterkennzeichnung.</p>
-  </div>
-</section>
-
-<section class="section section--light">
-  <div class="legal-layout u-reveal">
-    <aside class="legal-toc" aria-label="Inhaltsverzeichnis">
-      <div class="legal-toc__title">Inhalt</div>
-      <ul>
-        <li><a href="#1-firmeninformationen">1. Firmeninformationen</a></li>
-        <li><a href="#2-kontakt">2. Kontakt</a></li>
-        <li><a href="#3-vertretungsberechtigte-personen">3. Vertretungsberechtigte Personen</a></li>
-        <li><a href="#4-haftung-fur-inhalte">4. Haftung für Inhalte</a></li>
-        <li><a href="#5-haftung-fur-links">5. Haftung für Links</a></li>
-        <li><a href="#6-urheberrecht">6. Urheberrecht</a></li>
-        <li><a href="#7-anwendbares-recht">7. Anwendbares Recht</a></li>
-        <li><a href="#8-datenschutz">8. Datenschutz</a></li>
-      </ul>
-    </aside>
-    <div class="legal-content">
-      <p class="legal-meta">Letzte Aktualisierung: April 2025 · Connexa GmbH</p>
-<h2 id="1-firmeninformationen">1. Firmeninformationen</h2>
-    <p>
-      <strong>Connexa GmbH</strong><br>
-      Wilerstrasse 82<br>
-      8370 Sirnach<br>
-      Schweiz
-    </p>
-    <p style="margin-top:0.75rem;">
-      <strong>Rechtsform:</strong> Gesellschaft mit beschränkter Haftung (GmbH)<br>
-      <strong>Rechtssitz:</strong> Sirnach<br>
-      <strong>Handelsregisteramt:</strong> TG<br>
-      <strong>Handelsregister-Nummer:</strong> CH-440.4.042.044-3<br>
-      <strong>UID/MWST:</strong> CHE-196.465.062<br>
-      <strong>Eintrag ins Handelsregister:</strong> 28.10.2024<br>
-      <strong>Firmenzweck:</strong> Entwicklung, Produktion und Vertrieb von Software und digitalen Plattformen, Erbringung von IT-Dienstleistungen aller Art, Handel mit und Vermarktung von digitalen Produkten und Lösungen.
-    </p>
-  
-
-  
-    <h2 id="2-kontakt">2. Kontakt</h2>
-    <p>
-      E-Mail: <a href="mailto:info@connexa-gmbh.ch">info@connexa-gmbh.ch</a><br>
-      Support: <a href="mailto:support@connexa-gmbh.ch">support@connexa-gmbh.ch</a><br>
-      Datenschutz: <a href="mailto:privacy@connexa-gmbh.ch">privacy@connexa-gmbh.ch</a>
-    </p>
-  
-
-  
-    <h2 id="3-vertretungsberechtigte-personen">3. Vertretungsberechtigte Personen</h2>
-    <p>
-      Marco P. Keller — Geschäftsführer<br>
-      <em>(Weitere Angaben auf Anfrage)</em>
-    </p>
-  
-
-  
-    <h2 id="4-haftung-fur-inhalte">4. Haftung für Inhalte</h2>
-    <p>Connexa GmbH ist als Diensteanbieter für eigene Inhalte auf diesen Seiten nach allgemeinen Gesetzen verantwortlich. Wir sind nicht verpflichtet, übermittelte oder gespeicherte fremde Informationen zu überwachen. Bei Bekanntwerden von Rechtsverletzungen werden die entsprechenden Inhalte umgehend entfernt.</p>
-  
-
-  
-    <h2 id="5-haftung-fur-links">5. Haftung für Links</h2>
-    <p>Unsere Website enthält Links zu externen Seiten. Für deren Inhalte sind die jeweiligen Anbieter verantwortlich. Zum Zeitpunkt der Verlinkung wurden die Seiten auf mögliche Rechtsverstösse überprüft. Bei Bekanntwerden von Rechtsverletzungen werden Links umgehend entfernt.</p>
-  
-
-  
-    <h2 id="6-urheberrecht">6. Urheberrecht</h2>
-    <p>Die durch Connexa erstellten Inhalte und Werke auf diesen Seiten unterliegen dem Schweizer Urheberrecht. Die Vervielfältigung, Bearbeitung, Verbreitung und jede Art der Verwertung ausserhalb der Grenzen des Urheberrechts bedürfen der schriftlichen Zustimmung von Connexa GmbH.</p>
-  
-
-  
-    <h2 id="7-anwendbares-recht">7. Anwendbares Recht</h2>
-    <p>Für dieses Impressum und allfällige Streitigkeiten im Zusammenhang mit der Nutzung dieser Website gilt ausschliesslich Schweizer Recht. Gerichtsstand ist Sirnach, Kanton Thurgau.</p>
-  
-
-  
-    <h2 id="8-datenschutz">8. Datenschutz</h2>
-    <p>Informationen zur Datenverarbeitung: <a href="privacy-policy.html">Datenschutzerklärung</a></p>
-    </div>
-  </div>
-</section>
-
-<section class="final-cta">
-  <div class="final-cta__inner u-reveal">
-    <h2>Fragen? <span class="serif">Schreib uns.</span></h2>
-    <p>Unser Datenschutzteam antwortet persönlich — auf Deutsch, Französisch oder Englisch.</p>
-    <div class="cluster">
-      <a href="mailto:privacy@connexa-gmbh.ch" class="btn btn--primary" data-magnetic>privacy@connexa-gmbh.ch</a>
-      <a href="contact.html" class="btn btn--secondary" data-magnetic>Kontakt</a>
-    </div>
-  </div>
-</section>
-
-</main>
-
-<script src="shared.js"></script>
-</body>
-</html>
+        /* Seitenwechsel zu einer App: Ihr Symbol fliegt mit und wird auf der neuen Seite zur Lampe (Regeln in global.css). */
+        var lamp;
+        var name = function (icon, change) {
+          icon.style.viewTransitionName = 'lamp';
+          var done = function () { icon.style.viewTransitionName = ''; };
+          change.finished.then(done, done);
+        };
+        addEventListener('click', function (e) {
+          var a = e.target.closest('a[href^="/apps/"]');
+          lamp = a && (a.querySelector('.icon') || (a.closest('[data-vt]') || a).querySelector('.icon'));
+        }, true);
+        addEventListener('pageswap', function (e) { if (e.viewTransition && lamp) name(lamp, e.viewTransition); });
+        addEventListener('pagereveal', function (e) {
+          var icon = e.viewTransition && document.querySelector('.show .scene .icon');
+          var r = icon && icon.getBoundingClientRect();
+          if (!r || r.bottom < 0) return;
+          d.dataset.via = 'lamp';
+          d.style.setProperty('--vx', r.left + r.width / 2 + 'px');
+          d.style.setProperty('--vy', r.top + r.height / 2 + 'px');
+          name(icon, e.viewTransition);
+        });
+      })(document.documentElement);
+    </script><title>Impressum | Connexa GmbH</title><meta name="description" content="Connexa GmbH, Wilerstrasse 82, 8370 Sirnach. UID CHE-196.465.062, eingetragen im Handelsregister des Kantons Thurgau."><link rel="canonical" href="https://connexa-gmbh.ch/impressum/"><link rel="preload" href="/_a/jost-latin.BzT6BTit.woff2" as="font" type="font/woff2" crossorigin><link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" href="/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#fff"><meta property="og:type" content="website"><meta property="og:site_name" content="Connexa GmbH"><meta property="og:locale" content="de_CH"><meta property="og:title" content="Impressum | Connexa GmbH"><meta property="og:description" content="Connexa GmbH, Wilerstrasse 82, 8370 Sirnach. UID CHE-196.465.062, eingetragen im Handelsregister des Kantons Thurgau."><meta property="og:url" content="https://connexa-gmbh.ch/impressum/"><meta property="og:image" content="https://connexa-gmbh.ch/og/connexa.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="/_a/Base.BExHLQ3l.css"><link rel="stylesheet" href="/_a/DocPage.CETu-YTi.css"></head><body><a class="skip" href="#inhalt">Zum Inhalt</a><div><header class="header wrap"><a class="brand" href="/" aria-label="Connexa, zur Startseite"><svg viewBox="0 0 624 792" fill="currentColor" aria-hidden="true"><circle cx="227" cy="60" r="27"></circle><circle cx="312" cy="43" r="27"></circle><circle cx="397.5" cy="60" r="27"></circle><path d="M252.5 130 16 639 67 707zM312 130 272 776H352zM371.5 130 608 639 557 707z"></path></svg>Connexa</a><button class="menu-btn" type="button" popovertarget="nav">Menü</button><nav class="nav" id="nav" popover aria-label="Hauptnavigation"><button class="menu-btn close" type="button" popovertarget="nav" popovertargetaction="hide">Schliessen</button><ul><li><a href="/apps/">Apps</a></li><li><a href="/leistungen/">Leistungen</a></li><li><a href="/ueber-uns/">Über uns</a></li><li><a href="/support/">Support</a></li><li><a href="/kontakt/">Kontakt</a></li></ul></nav></header></div><main id="inhalt" tabindex="-1"><div class="doc wrap" data-astro-cid-ecugnumn><header data-astro-cid-ecugnumn><h1 data-astro-cid-ecugnumn>Impressum</h1><p class="lead" data-astro-cid-ecugnumn>Connexa GmbH ist verantwortlich für diese Website und für alle Apps, die hier vorgestellt werden.</p></header><nav class="toc" aria-label="Auf dieser Seite" data-astro-cid-ecugnumn><h2 data-astro-cid-ecugnumn>Auf dieser Seite</h2><ul data-astro-cid-ecugnumn><li data-astro-cid-ecugnumn><a href="#firma" data-astro-cid-ecugnumn>Firma</a></li><li data-astro-cid-ecugnumn><a href="#kontakt" data-astro-cid-ecugnumn>Kontakt</a></li><li data-astro-cid-ecugnumn><a href="#inhalte" data-astro-cid-ecugnumn>Inhalte und Links</a></li><li data-astro-cid-ecugnumn><a href="#urheberrecht" data-astro-cid-ecugnumn>Urheberrecht und Marken</a></li><li data-astro-cid-ecugnumn><a href="#recht" data-astro-cid-ecugnumn>Anwendbares Recht</a></li></ul></nav><details class="toc-small" data-astro-cid-ecugnumn><summary data-astro-cid-ecugnumn>Auf dieser Seite</summary><ul data-astro-cid-ecugnumn><li data-astro-cid-ecugnumn><a href="#firma" data-astro-cid-ecugnumn>Firma</a></li><li data-astro-cid-ecugnumn><a href="#kontakt" data-astro-cid-ecugnumn>Kontakt</a></li><li data-astro-cid-ecugnumn><a href="#inhalte" data-astro-cid-ecugnumn>Inhalte und Links</a></li><li data-astro-cid-ecugnumn><a href="#urheberrecht" data-astro-cid-ecugnumn>Urheberrecht und Marken</a></li><li data-astro-cid-ecugnumn><a href="#recht" data-astro-cid-ecugnumn>Anwendbares Recht</a></li></ul></details><div class="text" data-astro-cid-ecugnumn><div data-astro-cid-ecugnumn><section id="firma" data-astro-cid-ecugnumn><h2 data-astro-cid-ecugnumn>Firma</h2><dl data-astro-cid-ecugnumn><div data-astro-cid-ecugnumn><dt data-astro-cid-ecugnumn>Name</dt><dd data-astro-cid-ecugnumn>Connexa GmbH</dd></div><div data-astro-cid-ecugnumn><dt data-astro-cid-ecugnumn>Adresse</dt><dd data-astro-cid-ecugnumn>Wilerstrasse 82<br>8370 Sirnach, Schweiz</dd></div><div data-astro-cid-ecugnumn><dt data-astro-cid-ecugnumn>Rechtsform</dt><dd data-astro-cid-ecugnumn>Gesellschaft mit beschränkter Haftung</dd></div><div data-astro-cid-ecugnumn><dt data-astro-cid-ecugnumn>Geschäftsführung</dt><dd data-astro-cid-ecugnumn>Marco Keller (Vorsitz)<br>Marius Jörger</dd></div><div data-astro-cid-ecugnumn><dt data-astro-cid-ecugnumn>UID</dt><dd data-astro-cid-ecugnumn>CHE-196.465.062</dd></div><div data-astro-cid-ecugnumn><dt data-astro-cid-ecugnumn>Handelsregister</dt><dd data-astro-cid-ecugnumn>Kanton Thurgau, CH-440.4.042.044-3<br>Eingetragen am 28. Oktober 2024</dd></div><div data-astro-cid-ecugnumn><dt data-astro-cid-ecugnumn>Zweck</dt><dd data-astro-cid-ecugnumn>Entwicklung, Produktion und Vertrieb von Software und digitalen Plattformen, IT-Dienstleistungen aller Art sowie Handel mit und Vermarktung von digitalen Produkten und Lösungen</dd></div></dl></section><section id="kontakt" data-astro-cid-ecugnumn><h2 data-astro-cid-ecugnumn>Kontakt</h2><dl data-astro-cid-ecugnumn><div data-astro-cid-ecugnumn><dt data-astro-cid-ecugnumn>Allgemein</dt><dd data-astro-cid-ecugnumn><a href="mailto:info@connexa-gmbh.ch">info@connexa-gmbh.ch</a></dd></div><div data-astro-cid-ecugnumn><dt data-astro-cid-ecugnumn>Hilfe zu Apps</dt><dd data-astro-cid-ecugnumn><a href="mailto:support@connexa-gmbh.ch">support@connexa-gmbh.ch</a></dd></div><div data-astro-cid-ecugnumn><dt data-astro-cid-ecugnumn>Datenschutz</dt><dd data-astro-cid-ecugnumn><a href="mailto:privacy@connexa-gmbh.ch">privacy@connexa-gmbh.ch</a></dd></div><div data-astro-cid-ecugnumn><dt data-astro-cid-ecugnumn>Medien</dt><dd data-astro-cid-ecugnumn><a href="mailto:press@connexa-gmbh.ch">press@connexa-gmbh.ch</a></dd></div></dl></section><section id="inhalte" data-astro-cid-ecugnumn><h2 data-astro-cid-ecugnumn>Inhalte und Links</h2><p data-astro-cid-ecugnumn>Wir erstellen die Inhalte dieser Website mit Sorgfalt und halten sie aktuell. Findest du einen Fehler oder siehst du eigene Rechte verletzt, schreib uns, und wir korrigieren es.</p><p data-astro-cid-ecugnumn>Für Seiten, auf die wir verlinken, sind deren Betreiber verantwortlich. Erfahren wir von rechtswidrigen Inhalten, entfernen wir den Link.</p></section><section id="urheberrecht" data-astro-cid-ecugnumn><h2 data-astro-cid-ecugnumn>Urheberrecht und Marken</h2><p data-astro-cid-ecugnumn>Texte, Gestaltung und Bilder dieser Website gehören der Connexa GmbH oder den jeweiligen Rechteinhabern. Wer sie ausserhalb der gesetzlichen Ausnahmen verwenden möchte, braucht unsere schriftliche Zustimmung. Für Medien gilt der Abschnitt <a href="/ueber-uns/#presse">Für Medien</a>.</p><p data-astro-cid-ecugnumn>Apple, App Store, iPhone und iPad sind Marken der Apple Inc. Google Play ist eine Marke der Google LLC. Alle übrigen Marken gehören ihren Inhabern.</p></section><section id="recht" data-astro-cid-ecugnumn><h2 data-astro-cid-ecugnumn>Anwendbares Recht</h2><p data-astro-cid-ecugnumn>Es gilt Schweizer Recht. Gerichtsstand ist Sirnach im Kanton Thurgau, zwingende Gerichtsstände vorbehalten.</p></section></div></div></div></main><footer class="footer wrap"><div class="cols"><div class="mark"><svg viewBox="0 0 624 792" fill="currentColor" aria-hidden="true"><circle cx="227" cy="60" r="27"></circle><circle cx="312" cy="43" r="27"></circle><circle cx="397.5" cy="60" r="27"></circle><path d="M252.5 130 16 639 67 707zM312 130 272 776H352zM371.5 130 608 639 557 707z"></path></svg><address>Connexa GmbH<br>Wilerstrasse 82<br>8370 Sirnach<br>Schweiz<br><a href="mailto:info@connexa-gmbh.ch">info@connexa-gmbh.ch</a></address></div><nav class="apps" aria-labelledby="f-apps"><h2 id="f-apps"><a href="/apps/">Apps</a></h2><ul class="two"><li><a href="/apps/heartdistance/">HeartDistance</a></li><li><a href="/apps/krypta/">Krypta</a></li><li><a href="/apps/nomask/">NoMask</a></li><li><a href="/apps/hideout/">Hideout</a></li><li><a href="/apps/sparecam/">SpareCam</a></li><li><a href="/apps/autocam/">Autocam</a></li><li><a href="/apps/fakecheck/">FakeCheck</a></li><li><a href="/apps/allmind/">AllMind AI</a></li><li><a href="/apps/collective-ai/">Collective AI</a></li><li><a href="/apps/quiet/">Quiet</a></li><li><a href="/apps/thinknode/">ThinkNode</a></li><li><a href="/apps/levelup-english/">LevelUp English B2</a></li><li><a href="/apps/bluelocation/">BlueLocation</a></li><li><a href="/apps/notruths-justdares/">NoTruths JustDares</a></li><li><a href="/apps/bluetooth-finder/">Bluetooth Finder</a></li></ul></nav><nav aria-labelledby="f-firm"><h2 id="f-firm">Firma</h2><ul><li><a href="/leistungen/">Leistungen</a></li><li><a href="/ueber-uns/">Über uns</a></li><li><a href="/support/">Support</a></li><li><a href="/kontakt/">Kontakt</a></li></ul></nav><nav aria-labelledby="f-legal"><h2 id="f-legal">Rechtliches</h2><ul><li><a href="/impressum/">Impressum</a></li><li><a href="/datenschutz/">Datenschutz</a></li><li><a href="/agb/">AGB</a></li><li><a href="/cookies/">Cookies</a></li><li><a href="/kinderschutz/">Kinderschutz</a></li><li><a href="/community/">Community-Regeln</a></li><li><a href="/barrierefreiheit/">Barrierefreiheit</a></li><li><a href="/datenanfrage/">Datenanfrage</a></li></ul></nav></div><p class="end">© 2026 Connexa GmbH</p></footer><script type="module" src="/_a/Base.astro_astro_type_script_index_0_lang.iYBMVvas.js"></script><script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.*"}}]},"eagerness":"moderate"}]}</script></body></html>
